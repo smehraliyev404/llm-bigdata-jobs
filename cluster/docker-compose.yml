@@ -1,0 +1,55 @@
+# Hadoop 3.4.3 (HDFS + YARN) + Spark 3.5.10 on Java 11
+# Laptop:      docker compose up -d
+# Workstation: docker compose --env-file workstation.env up -d --scale worker=3
+name: bigdata-proj
+
+x-node: &node
+  image: bigdata-proj:hadoop3.4.3-spark3.5.10
+  env_file: ["${ENV_FILE:-.env}"]     # sizes, replication etc. (.env = laptop, workstation.env = lab)
+
+services:
+  namenode:
+    <<: *node
+    build: .
+    hostname: namenode
+    environment: { ROLE: namenode }
+    ports: ["19870:9870"]          # HDFS UI  -> http://localhost:19870
+    volumes: [nn:/data]
+
+  worker:                          # one "node" = DataNode + NodeManager; count with --scale worker=N
+    <<: *node
+    environment: { ROLE: worker }
+    depends_on: [namenode]
+    deploy:
+      resources:
+        limits: { cpus: "${WORKER_CPUS}", memory: "${WORKER_MEM}" }
+    volumes: [/data]               # each worker gets its own disk volume
+
+  resourcemanager:
+    <<: *node
+    hostname: resourcemanager
+    environment: { ROLE: resourcemanager }
+    ports: ["18088:8088"]          # YARN UI  -> http://localhost:18088
+    depends_on: [namenode]
+
+  historyserver:
+    <<: *node
+    hostname: historyserver
+    environment: { ROLE: historyserver }
+    ports: ["19888:19888"]         # MapReduce job history -> http://localhost:19888
+    depends_on: [namenode]
+
+  client:                          # edge node: we submit every job from here
+    <<: *node
+    hostname: client
+    environment: { ROLE: client }
+    depends_on: [namenode, resourcemanager]
+    volumes:
+      - ../jobs:/jobs              # our MapReduce / Spark code
+      - ../data:/local-data        # dataset files to load into HDFS
+      - ../results:/results        # runtimes.csv + job logs from bench.sh
+      - ./smoke-test:/smoke-test
+      - ./scripts:/scripts:ro
+
+volumes:
+  nn:

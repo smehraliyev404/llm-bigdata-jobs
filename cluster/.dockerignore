@@ -1,0 +1,3 @@
+downloads/*.sha512
+smoke-test
+*.md

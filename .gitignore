@@ -1,0 +1,18 @@
+# Big files: never in git
+data/*
+!data/README.md
+cluster/downloads/
+results/logs/
+*.zip
+*.jar
+
+# Local / OS files
+cluster/.current-env
+.DS_Store
+*.textClipping
+~$*
+__pycache__/
+*.class
+
+# LLM code stays out until the code freeze (Tue 8 Dec evening); Member 2 adds it after that
+jobs/llm/

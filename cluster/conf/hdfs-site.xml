@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<configuration>
+  <!-- Same replication for every run (see plan). Set in .env -->
+  <property><name>dfs.replication</name><value>${HDFS_REPLICATION}</value></property>
+  <property><name>dfs.namenode.name.dir</name><value>/data/nn</value></property>
+  <property><name>dfs.datanode.data.dir</name><value>/data/dn</value></property>
+  <property><name>dfs.permissions.enabled</name><value>false</value></property>
+  <!-- Containers have no reverse DNS -->
+  <property><name>dfs.namenode.datanode.registration.ip-hostname-check</name><value>false</value></property>
+</configuration>

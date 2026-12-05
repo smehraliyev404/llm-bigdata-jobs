@@ -1,0 +1,4 @@
+# Test plan for run-all.sh: the smoke-test word counts (needs /smoke/input.txt from smoke-test/run.sh).
+# One line = arguments of bench.sh:  TASK IMPL AUTHOR SIZE HDFS_OUT command ...   (no spaces inside an argument)
+smoke rdd hand tiny /smoke/rdd-out spark-submit /smoke-test/wordcount.py hdfs:///smoke/input.txt
+smoke mr hand tiny /smoke/mr-out hadoop jar /opt/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-examples-3.4.3.jar wordcount /smoke/input.txt /smoke/mr-out
