@@ -1,9 +1,11 @@
 import java.io.IOException;
 import org.apache.hadoop.io.NullWritable;
+import org.apache.hadoop.io.IntWritable;
 import org.apache.hadoop.fs.Path;
 import org.apache.hadoop.io.Text;
 import org.apache.hadoop.mapreduce.Job;
 import org.apache.hadoop.mapreduce.Mapper;
+import org.apache.hadoop.mapreduce.Reducer;
 import org.apache.hadoop.mapreduce.lib.input.FileInputFormat;
 import org.apache.hadoop.mapreduce.lib.output.FileOutputFormat;
 
@@ -17,14 +19,18 @@ public class TaskA {
 
             String[] words = value.toString().split(",", -1);
             if (words.length != 19) return;
-
+            if (words[1].isEmpty() || words[7].isEmpty() || words[8].isEmpty() || words[16].isEmpty()) return;
+            String out = String.join(",", words[1], words[7], words[8], words[4], words[16]);
+            
             try {
-                double fare = Double.parseDouble(words[10]);
-                if (fare > 50) context.write(value, NullWritable.get());
+                double trip = Double.parseDouble(words[4]);
+                if (trip > 20) context.write(new Text(out), NullWritable.get());
             }
             catch (NumberFormatException e) {}
             }
     }
+
+
         public static void main (String[] args) throws Exception{
             Job job = Job.getInstance();
             job.setJarByClass(TaskA.class);
