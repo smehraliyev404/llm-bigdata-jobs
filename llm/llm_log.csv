@@ -1,0 +1,13 @@
+job,task,impl,model,interface,date,attempt,file,stage_reached,error_type,error_first_line,checker_result,notes
+a_mr,a,mr,,,,0,,,,,,
+a_rdd,a,rdd,,,,0,,,,,,
+a_df,a,df,,,,0,,,,,,
+b_mr,b,mr,,,,0,,,,,,
+b_rdd,b,rdd,,,,0,,,,,,
+b_df,b,df,,,,0,,,,,,
+c_mr,c,mr,,,,0,,,,,,
+c_rdd,c,rdd,,,,0,,,,,,
+c_df,c,df,,,,0,,,,,,
+d_mr,d,mr,,,,0,,,,,,
+d_rdd,d,rdd,,,,0,,,,,,
+d_df,d,df,,,,0,,,,,,
