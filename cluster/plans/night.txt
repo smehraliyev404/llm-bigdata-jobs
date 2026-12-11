@@ -1,0 +1,61 @@
+# Thu: MR + RDD at 5/10/1 GB, LLM jobs at 5 GB, DataFrame-with-UDF (df_udf) at 1/5 GB. 1 warm-up + 3 runs each.
+#   tmux:  ./scripts/run-all.sh plans/night.txt 2>&1 | tee ../results/night.out
+# Needs both jars: ./scripts/build-mr.sh  and  ./scripts/build-mr.sh llm/mr
+# New DataFrame (jobs/df) + 1 vs 3 DataNodes run Fri.
+
+# --- 5gb: MapReduce + RDD
+a mr hand 5gb /out/a_mr_hand hadoop jar /jobs/mr/tasks.jar TaskA /data/5gb /out/a_mr_hand
+b mr hand 5gb /out/b_mr_hand hadoop jar /jobs/mr/tasks.jar TaskB /data/5gb /out/b_mr_hand
+c mr hand 5gb /out/c_mr_hand hadoop jar /jobs/mr/tasks.jar TaskC /data/5gb /out/c_mr_hand /data/lookup/taxi_zones.csv
+d mr hand 5gb /out/d_mr_hand hadoop jar /jobs/mr/tasks.jar TaskD /data/5gb /out/d_mr_hand
+a rdd hand 5gb /out/a_rdd_hand spark-submit /jobs/rdd/task_a.py /data/5gb /out/a_rdd_hand
+b rdd hand 5gb /out/b_rdd_hand spark-submit /jobs/rdd/task_b.py /data/5gb /out/b_rdd_hand
+c rdd hand 5gb /out/c_rdd_hand spark-submit /jobs/rdd/task_c.py /data/5gb /out/c_rdd_hand /data/lookup/taxi_zones.csv
+d rdd hand 5gb /out/d_rdd_hand spark-submit /jobs/rdd/task_d.py /data/5gb /out/d_rdd_hand
+
+# --- 10gb: MapReduce + RDD
+a mr hand 10gb /out/a_mr_hand hadoop jar /jobs/mr/tasks.jar TaskA /data/10gb /out/a_mr_hand
+b mr hand 10gb /out/b_mr_hand hadoop jar /jobs/mr/tasks.jar TaskB /data/10gb /out/b_mr_hand
+c mr hand 10gb /out/c_mr_hand hadoop jar /jobs/mr/tasks.jar TaskC /data/10gb /out/c_mr_hand /data/lookup/taxi_zones.csv
+d mr hand 10gb /out/d_mr_hand hadoop jar /jobs/mr/tasks.jar TaskD /data/10gb /out/d_mr_hand
+a rdd hand 10gb /out/a_rdd_hand spark-submit /jobs/rdd/task_a.py /data/10gb /out/a_rdd_hand
+b rdd hand 10gb /out/b_rdd_hand spark-submit /jobs/rdd/task_b.py /data/10gb /out/b_rdd_hand
+c rdd hand 10gb /out/c_rdd_hand spark-submit /jobs/rdd/task_c.py /data/10gb /out/c_rdd_hand /data/lookup/taxi_zones.csv
+d rdd hand 10gb /out/d_rdd_hand spark-submit /jobs/rdd/task_d.py /data/10gb /out/d_rdd_hand
+
+
+# --- 5gb: LLM jobs (attempt 0, all 12 PASSED the 1 GB check)
+a mr llm 5gb /out/a_mr_llm hadoop jar /jobs/llm/mr/tasks.jar TaskA /data/5gb /out/a_mr_llm
+b mr llm 5gb /out/b_mr_llm hadoop jar /jobs/llm/mr/tasks.jar TaskB /data/5gb /out/b_mr_llm
+c mr llm 5gb /out/c_mr_llm hadoop jar /jobs/llm/mr/tasks.jar TaskC /data/5gb /out/c_mr_llm /data/lookup/taxi_zones.csv
+d mr llm 5gb /out/d_mr_llm hadoop jar /jobs/llm/mr/tasks.jar TaskD /data/5gb /out/d_mr_llm
+a rdd llm 5gb /out/a_rdd_llm spark-submit /jobs/llm/rdd/task_a.py /data/5gb /out/a_rdd_llm
+b rdd llm 5gb /out/b_rdd_llm spark-submit /jobs/llm/rdd/task_b.py /data/5gb /out/b_rdd_llm
+c rdd llm 5gb /out/c_rdd_llm spark-submit /jobs/llm/rdd/task_c.py /data/5gb /out/c_rdd_llm /data/lookup/taxi_zones.csv
+d rdd llm 5gb /out/d_rdd_llm spark-submit /jobs/llm/rdd/task_d.py /data/5gb /out/d_rdd_llm
+a df llm 5gb /out/a_df_llm spark-submit /jobs/llm/df/task_a.py /data/5gb /out/a_df_llm
+b df llm 5gb /out/b_df_llm spark-submit /jobs/llm/df/task_b.py /data/5gb /out/b_df_llm
+c df llm 5gb /out/c_df_llm spark-submit /jobs/llm/df/task_c.py /data/5gb /out/c_df_llm /data/lookup/taxi_zones.csv
+d df llm 5gb /out/d_df_llm spark-submit /jobs/llm/df/task_d.py /data/5gb /out/d_df_llm
+
+# --- 1gb: MapReduce + RDD
+a mr hand 1gb /out/a_mr_hand hadoop jar /jobs/mr/tasks.jar TaskA /data/1gb /out/a_mr_hand
+b mr hand 1gb /out/b_mr_hand hadoop jar /jobs/mr/tasks.jar TaskB /data/1gb /out/b_mr_hand
+c mr hand 1gb /out/c_mr_hand hadoop jar /jobs/mr/tasks.jar TaskC /data/1gb /out/c_mr_hand /data/lookup/taxi_zones.csv
+d mr hand 1gb /out/d_mr_hand hadoop jar /jobs/mr/tasks.jar TaskD /data/1gb /out/d_mr_hand
+a rdd hand 1gb /out/a_rdd_hand spark-submit /jobs/rdd/task_a.py /data/1gb /out/a_rdd_hand
+b rdd hand 1gb /out/b_rdd_hand spark-submit /jobs/rdd/task_b.py /data/1gb /out/b_rdd_hand
+c rdd hand 1gb /out/c_rdd_hand spark-submit /jobs/rdd/task_c.py /data/1gb /out/c_rdd_hand /data/lookup/taxi_zones.csv
+d rdd hand 1gb /out/d_rdd_hand spark-submit /jobs/rdd/task_d.py /data/1gb /out/d_rdd_hand
+
+# --- 1gb: DataFrame with Python UDF (old version)
+a df_udf hand 1gb /out/a_df_udf_hand spark-submit /jobs/df_udf/task_a.py /data/1gb /out/a_df_udf_hand
+b df_udf hand 1gb /out/b_df_udf_hand spark-submit /jobs/df_udf/task_b.py /data/1gb /out/b_df_udf_hand
+c df_udf hand 1gb /out/c_df_udf_hand spark-submit /jobs/df_udf/task_c.py /data/1gb /data/lookup/taxi_zones.csv /out/c_df_udf_hand
+d df_udf hand 1gb /out/d_df_udf_hand spark-submit /jobs/df_udf/task_d.py /data/1gb /out/d_df_udf_hand
+
+# --- 5gb: DataFrame with Python UDF (old version)
+a df_udf hand 5gb /out/a_df_udf_hand spark-submit /jobs/df_udf/task_a.py /data/5gb /out/a_df_udf_hand
+b df_udf hand 5gb /out/b_df_udf_hand spark-submit /jobs/df_udf/task_b.py /data/5gb /out/b_df_udf_hand
+c df_udf hand 5gb /out/c_df_udf_hand spark-submit /jobs/df_udf/task_c.py /data/5gb /data/lookup/taxi_zones.csv /out/c_df_udf_hand
+d df_udf hand 5gb /out/d_df_udf_hand spark-submit /jobs/df_udf/task_d.py /data/5gb /out/d_df_udf_hand

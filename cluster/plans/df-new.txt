@@ -1,0 +1,21 @@
+# Fri: NEW DataFrame jobs (jobs/df, no UDF) at 5 -> 10 -> 1 GB, 1 warm-up + 3 runs each (12 jobs).
+#   tmux:  ./scripts/run-all.sh plans/df-new.txt 2>&1 | tee ../results/df-new.out
+# Run only after test-df-1gb.txt passed the check. Then 1 vs 3 DataNodes last.
+
+# --- 5gb: DataFrame (new, no UDF)
+a df hand 5gb /out/a_df_hand spark-submit /jobs/df/task_a.py /data/5gb /out/a_df_hand
+b df hand 5gb /out/b_df_hand spark-submit /jobs/df/task_b.py /data/5gb /out/b_df_hand
+c df hand 5gb /out/c_df_hand spark-submit /jobs/df/task_c.py /data/5gb /data/lookup/taxi_zones.csv /out/c_df_hand
+d df hand 5gb /out/d_df_hand spark-submit /jobs/df/task_d.py /data/5gb /out/d_df_hand
+
+# --- 10gb: DataFrame (new, no UDF)
+a df hand 10gb /out/a_df_hand spark-submit /jobs/df/task_a.py /data/10gb /out/a_df_hand
+b df hand 10gb /out/b_df_hand spark-submit /jobs/df/task_b.py /data/10gb /out/b_df_hand
+c df hand 10gb /out/c_df_hand spark-submit /jobs/df/task_c.py /data/10gb /data/lookup/taxi_zones.csv /out/c_df_hand
+d df hand 10gb /out/d_df_hand spark-submit /jobs/df/task_d.py /data/10gb /out/d_df_hand
+
+# --- 1gb: DataFrame (new, no UDF)
+a df hand 1gb /out/a_df_hand spark-submit /jobs/df/task_a.py /data/1gb /out/a_df_hand
+b df hand 1gb /out/b_df_hand spark-submit /jobs/df/task_b.py /data/1gb /out/b_df_hand
+c df hand 1gb /out/c_df_hand spark-submit /jobs/df/task_c.py /data/1gb /data/lookup/taxi_zones.csv /out/c_df_hand
+d df hand 1gb /out/d_df_hand spark-submit /jobs/df/task_d.py /data/1gb /out/d_df_hand

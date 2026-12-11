@@ -1,55 +1,28 @@
 import argparse
-import csv
-from datetime import datetime
-from decimal import Context, Decimal, InvalidOperation, ROUND_HALF_UP
 
 from pyspark.sql import SparkSession
 from pyspark.sql import functions as F
 
 
-PICKUP_FORMAT = "%Y-%m-%d %H:%M:%S"
-AMOUNT_PRECISION = 28
-AMOUNT_SCALE = 18
-AMOUNT_UNIT = Decimal(f"1e-{AMOUNT_SCALE}")
-AMOUNT_CONTEXT = Context(prec=AMOUNT_PRECISION, rounding=ROUND_HALF_UP)
-TRIP_SCHEMA = f"""array<struct<
-    hour:int,
-    fare:decimal({AMOUNT_PRECISION}, {AMOUNT_SCALE}),
-    tip:decimal({AMOUNT_PRECISION}, {AMOUNT_SCALE})
->>"""
+TRIP_SCHEMA = """
+    VendorID string, tpep_pickup_datetime string, tpep_dropoff_datetime string,
+    passenger_count string, trip_distance string, RatecodeID string,
+    store_and_fwd_flag string, PULocationID string, DOLocationID string,
+    payment_type string, fare_amount string, extra string, mta_tax string,
+    tip_amount string, tolls_amount string, improvement_surcharge string,
+    total_amount string, congestion_surcharge string, airport_fee string
+"""
+
+NUMBER_PATTERN = r"(?U)^\s*[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?\s*$"
 
 
-def parse_amount(text):
-    text = text.strip()
-    if not text.isascii() or "_" in text:
-        raise ValueError("Expected a number")
-    amount = Decimal(text)
-    if not amount.is_finite():
-        raise ValueError("Expected a finite number")
-    # Match the Spark decimal type so an out-of-range amount can be dropped here.
-    return amount.quantize(AMOUNT_UNIT, context=AMOUNT_CONTEXT)
-
-
-def validate_trip(line):
-    try:
-        fields = next(csv.reader([line], strict=True))
-    except csv.Error:
-        return []
-
-    if len(fields) != 19:
-        return []
-
-    try:
-        pickup_text = fields[1]
-        pickup_time = datetime.strptime(pickup_text, PICKUP_FORMAT)
-        if pickup_time.isoformat(sep=" ") != pickup_text:
-            return []
-        fare = parse_amount(fields[10])
-        tip = parse_amount(fields[13])
-    except (ValueError, InvalidOperation):
-        return []
-
-    return [(pickup_time.hour, fare, tip)]
+def parse_amount(name):
+    text = F.col(name)
+    trimmed = f"regexp_replace({name}, r'(?U)^\\s+|\\s+$', '')"
+    return F.when(text.rlike(NUMBER_PATTERN), F.coalesce(
+        F.expr(f"try_cast({name} AS DECIMAL(28, 18))"),
+        F.expr(f"try_cast({trimmed} AS DECIMAL(28, 18))"),
+    ))
 
 
 def main():
@@ -58,13 +31,30 @@ def main():
     parser.add_argument("output_folder")
     args = parser.parse_args()
 
-    spark = SparkSession.builder.appName("Taxi Task B").getOrCreate()
+    # Check the full field count even when the job only uses a few columns.
+    spark = (
+        SparkSession.builder.appName("Taxi Task B")
+        .config("spark.sql.csv.parser.columnPruning.enabled", "false")
+        .config("spark.sql.legacy.timeParserPolicy", "CORRECTED")
+        .config("spark.sql.timestampType", "TIMESTAMP_NTZ")
+        .getOrCreate()
+    )
     try:
-        lines = spark.read.text(args.input_folder)
-        validate = F.udf(validate_trip, TRIP_SCHEMA)
-        trips = lines.select(F.inline(validate("value")))
+        trips = spark.read.csv(
+            args.input_folder, schema=TRIP_SCHEMA, header=False, mode="DROPMALFORMED", escape='"'
+        )
 
-        hourly = trips.groupBy("hour").agg(
+        pickup = F.try_to_timestamp("tpep_pickup_datetime", F.lit("yyyy-MM-dd HH:mm:ss"))
+        values = trips.where(F.length("tpep_pickup_datetime") == 19).select(
+            pickup.alias("pickup"),
+            parse_amount("fare_amount").alias("fare"),
+            parse_amount("tip_amount").alias("tip"),
+        )
+        valid_trips = values.where(
+            (F.year("pickup") > 0) & F.col("fare").isNotNull() & F.col("tip").isNotNull()
+        )
+
+        hourly = valid_trips.groupBy(F.hour("pickup").alias("hour")).agg(
             F.count("*").alias("trips"),
             F.round(F.avg("fare"), 2).alias("avg_fare"),
             F.round(F.avg("tip"), 2).alias("avg_tip"),
@@ -75,7 +65,6 @@ def main():
             F.regexp_replace(F.col("avg_fare").cast("string"), r"\.00$", "").alias("avg_fare"),
             F.regexp_replace(F.col("avg_tip").cast("string"), r"\.00$", "").alias("avg_tip"),
         )
-        # There are at most 24 rows, so write them in order in one part file.
         output.coalesce(1).orderBy("hour").write.csv(args.output_folder, header=False)
     finally:
         spark.stop()

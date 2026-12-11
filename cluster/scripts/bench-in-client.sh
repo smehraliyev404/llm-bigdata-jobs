@@ -2,7 +2,7 @@
 # Runs INSIDE the client container. Use scripts/bench.sh instead of calling this directly.
 set -uo pipefail
 TASK=$1 IMPL=$2 AUTHOR=$3 SIZE=$4 OUT=$5; shift 5
-case "$IMPL"   in mr|rdd|df) ;; *) echo "IMPL must be mr, rdd or df";  exit 2 ;; esac
+case "$IMPL"   in mr|rdd|df|df_udf) ;; *) echo "IMPL must be mr, rdd, df or df_udf"; exit 2 ;; esac
 case "$AUTHOR" in hand|llm)  ;; *) echo "AUTHOR must be hand or llm"; exit 2 ;; esac
 
 CSV=/results/runtimes.csv

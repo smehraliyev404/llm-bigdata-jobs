@@ -1,0 +1,14 @@
+# 1 GB test of the 12 LLM jobs (attempt 0), 1 run each:  RUNS=1 WARMUP=0 ./scripts/run-all.sh plans/test-llm-1gb.txt
+# Build first: ./scripts/build-mr.sh llm/mr.  All task c jobs: <in> <out> <zones file> (as in llm/prompts).
+a mr llm test1gb /out/a_mr_llm hadoop jar /jobs/llm/mr/tasks.jar TaskA /data/1gb /out/a_mr_llm
+b mr llm test1gb /out/b_mr_llm hadoop jar /jobs/llm/mr/tasks.jar TaskB /data/1gb /out/b_mr_llm
+c mr llm test1gb /out/c_mr_llm hadoop jar /jobs/llm/mr/tasks.jar TaskC /data/1gb /out/c_mr_llm /data/lookup/taxi_zones.csv
+d mr llm test1gb /out/d_mr_llm hadoop jar /jobs/llm/mr/tasks.jar TaskD /data/1gb /out/d_mr_llm
+a rdd llm test1gb /out/a_rdd_llm spark-submit /jobs/llm/rdd/task_a.py /data/1gb /out/a_rdd_llm
+b rdd llm test1gb /out/b_rdd_llm spark-submit /jobs/llm/rdd/task_b.py /data/1gb /out/b_rdd_llm
+c rdd llm test1gb /out/c_rdd_llm spark-submit /jobs/llm/rdd/task_c.py /data/1gb /out/c_rdd_llm /data/lookup/taxi_zones.csv
+d rdd llm test1gb /out/d_rdd_llm spark-submit /jobs/llm/rdd/task_d.py /data/1gb /out/d_rdd_llm
+a df llm test1gb /out/a_df_llm spark-submit /jobs/llm/df/task_a.py /data/1gb /out/a_df_llm
+b df llm test1gb /out/b_df_llm spark-submit /jobs/llm/df/task_b.py /data/1gb /out/b_df_llm
+c df llm test1gb /out/c_df_llm spark-submit /jobs/llm/df/task_c.py /data/1gb /out/c_df_llm /data/lookup/taxi_zones.csv
+d df llm test1gb /out/d_df_llm spark-submit /jobs/llm/df/task_d.py /data/1gb /out/d_df_llm

@@ -1,0 +1,14 @@
+# Fri, LAST: 1 DataNode vs 3 (scalability). Tasks b + c at 5 GB for MR, RDD and the new DF (6 jobs, 1 warm-up + 3 runs).
+# The 3-worker numbers already exist (night.txt + df-new.txt); runtimes.csv column 6 = number of workers.
+# Steps (the reset wipes HDFS; jobs/ and results/ on disk are safe):
+#   ./scripts/start.sh workstation 1 --reset
+#   ./scripts/load-data.sh trips_5gb /data/5gb
+#   ./scripts/load-data.sh zones /data/lookup
+#   ./scripts/run-all.sh plans/nodes1.txt 2>&1 | tee ../results/nodes1.out
+
+b mr hand 5gb /out/b_mr_hand hadoop jar /jobs/mr/tasks.jar TaskB /data/5gb /out/b_mr_hand
+c mr hand 5gb /out/c_mr_hand hadoop jar /jobs/mr/tasks.jar TaskC /data/5gb /out/c_mr_hand /data/lookup/taxi_zones.csv
+b rdd hand 5gb /out/b_rdd_hand spark-submit /jobs/rdd/task_b.py /data/5gb /out/b_rdd_hand
+c rdd hand 5gb /out/c_rdd_hand spark-submit /jobs/rdd/task_c.py /data/5gb /out/c_rdd_hand /data/lookup/taxi_zones.csv
+b df hand 5gb /out/b_df_hand spark-submit /jobs/df/task_b.py /data/5gb /out/b_df_hand
+c df hand 5gb /out/c_df_hand spark-submit /jobs/df/task_c.py /data/5gb /data/lookup/taxi_zones.csv /out/c_df_hand

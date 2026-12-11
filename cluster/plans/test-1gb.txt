@@ -1,0 +1,16 @@
+# 1 GB test of all 12 hand-written jobs, 1 run each:  RUNS=1 WARMUP=0 ./scripts/run-all.sh plans/test-1gb.txt
+# SIZE is "test1gb" so these rows stay apart from the real 1gb results in runtimes.csv.
+# Task c argument order differs: MR + RDD = <in> <out> <zones>, DF = <in> <zones> <out>.
+# MR TaskC opens the zones path as one file, so all c jobs get the file, not the folder.
+a mr hand test1gb /out/a_mr_hand hadoop jar /jobs/mr/tasks.jar TaskA /data/1gb /out/a_mr_hand
+b mr hand test1gb /out/b_mr_hand hadoop jar /jobs/mr/tasks.jar TaskB /data/1gb /out/b_mr_hand
+c mr hand test1gb /out/c_mr_hand hadoop jar /jobs/mr/tasks.jar TaskC /data/1gb /out/c_mr_hand /data/lookup/taxi_zones.csv
+d mr hand test1gb /out/d_mr_hand hadoop jar /jobs/mr/tasks.jar TaskD /data/1gb /out/d_mr_hand
+a rdd hand test1gb /out/a_rdd_hand spark-submit /jobs/rdd/task_a.py /data/1gb /out/a_rdd_hand
+b rdd hand test1gb /out/b_rdd_hand spark-submit /jobs/rdd/task_b.py /data/1gb /out/b_rdd_hand
+c rdd hand test1gb /out/c_rdd_hand spark-submit /jobs/rdd/task_c.py /data/1gb /out/c_rdd_hand /data/lookup/taxi_zones.csv
+d rdd hand test1gb /out/d_rdd_hand spark-submit /jobs/rdd/task_d.py /data/1gb /out/d_rdd_hand
+a df hand test1gb /out/a_df_hand spark-submit /jobs/df/task_a.py /data/1gb /out/a_df_hand
+b df hand test1gb /out/b_df_hand spark-submit /jobs/df/task_b.py /data/1gb /out/b_df_hand
+c df hand test1gb /out/c_df_hand spark-submit /jobs/df/task_c.py /data/1gb /data/lookup/taxi_zones.csv /out/c_df_hand
+d df hand test1gb /out/d_df_hand spark-submit /jobs/df/task_d.py /data/1gb /out/d_df_hand

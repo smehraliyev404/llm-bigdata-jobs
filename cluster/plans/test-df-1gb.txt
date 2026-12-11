@@ -1,0 +1,6 @@
+# 1 GB test of the NEW DataFrame jobs (no UDF), 1 run each:  RUNS=1 WARMUP=0 ./scripts/run-all.sh plans/test-df-1gb.txt
+# SIZE "test1gb_new" keeps these apart from the old-DF test rows in runtimes.csv. Check after with check.sh vs a_1gb..d_1gb.
+a df hand test1gb_new /out/a_df_hand spark-submit /jobs/df/task_a.py /data/1gb /out/a_df_hand
+b df hand test1gb_new /out/b_df_hand spark-submit /jobs/df/task_b.py /data/1gb /out/b_df_hand
+c df hand test1gb_new /out/c_df_hand spark-submit /jobs/df/task_c.py /data/1gb /data/lookup/taxi_zones.csv /out/c_df_hand
+d df hand test1gb_new /out/d_df_hand spark-submit /jobs/df/task_d.py /data/1gb /out/d_df_hand
