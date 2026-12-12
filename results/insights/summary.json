@@ -1,0 +1,3344 @@
+{
+  "dataset": "1 GB / 1 GiB nested reference subset",
+  "scope": "Source files cover January-April 2022 (partial April); anomalous dates are retained.",
+  "task_a": {
+    "part_files_read": 8,
+    "long_trips": 102238,
+    "max_recorded_distance_miles": "348798.53",
+    "pickups": [
+      {
+        "location_id": 132,
+        "zone": "JFK Airport",
+        "trips": 73726,
+        "share_of_long_trips": 0.7211213051898512
+      },
+      {
+        "location_id": 138,
+        "zone": "LaGuardia Airport",
+        "trips": 4183,
+        "share_of_long_trips": 0.04091433713492048
+      },
+      {
+        "location_id": 264,
+        "zone": "Unknown zone (264)",
+        "trips": 2022,
+        "share_of_long_trips": 0.019777382186662494
+      },
+      {
+        "location_id": 239,
+        "zone": "Upper West Side South",
+        "trips": 1805,
+        "share_of_long_trips": 0.01765488370273284
+      },
+      {
+        "location_id": 142,
+        "zone": "Lincoln Square East",
+        "trips": 1031,
+        "share_of_long_trips": 0.01008431307341693
+      },
+      {
+        "location_id": 238,
+        "zone": "Upper West Side North",
+        "trips": 937,
+        "share_of_long_trips": 0.009164889767014222
+      },
+      {
+        "location_id": 230,
+        "zone": "Times Sq/Theatre District",
+        "trips": 884,
+        "share_of_long_trips": 0.008646491519787164
+      },
+      {
+        "location_id": 265,
+        "zone": "Outside of NYC",
+        "trips": 830,
+        "share_of_long_trips": 0.008118312173555822
+      },
+      {
+        "location_id": 13,
+        "zone": "Battery Park City",
+        "trips": 826,
+        "share_of_long_trips": 0.008079187777538684
+      },
+      {
+        "location_id": 161,
+        "zone": "Midtown Center",
+        "trips": 807,
+        "share_of_long_trips": 0.007893346896457286
+      },
+      {
+        "location_id": 163,
+        "zone": "Midtown North",
+        "trips": 685,
+        "share_of_long_trips": 0.006700052817934623
+      },
+      {
+        "location_id": 70,
+        "zone": "East Elmhurst",
+        "trips": 650,
+        "share_of_long_trips": 0.006357714352784679
+      },
+      {
+        "location_id": 261,
+        "zone": "World Trade Center",
+        "trips": 615,
+        "share_of_long_trips": 0.006015375887634735
+      },
+      {
+        "location_id": 237,
+        "zone": "Upper East Side South",
+        "trips": 515,
+        "share_of_long_trips": 0.005037265987206323
+      },
+      {
+        "location_id": 143,
+        "zone": "Lincoln Square West",
+        "trips": 497,
+        "share_of_long_trips": 0.004861206205129209
+      },
+      {
+        "location_id": 140,
+        "zone": "Lenox Hill East",
+        "trips": 487,
+        "share_of_long_trips": 0.004763395215086367
+      },
+      {
+        "location_id": 162,
+        "zone": "Midtown East",
+        "trips": 481,
+        "share_of_long_trips": 0.004704708621060662
+      },
+      {
+        "location_id": 87,
+        "zone": "Financial District North",
+        "trips": 474,
+        "share_of_long_trips": 0.004636240928030674
+      },
+      {
+        "location_id": 48,
+        "zone": "Clinton East",
+        "trips": 473,
+        "share_of_long_trips": 0.0046264598290263895
+      },
+      {
+        "location_id": 231,
+        "zone": "TriBeCa/Civic Center",
+        "trips": 423,
+        "share_of_long_trips": 0.0041374048788121835
+      },
+      {
+        "location_id": 141,
+        "zone": "Lenox Hill West",
+        "trips": 421,
+        "share_of_long_trips": 0.004117842680803615
+      },
+      {
+        "location_id": 43,
+        "zone": "Central Park",
+        "trips": 374,
+        "share_of_long_trips": 0.0036581310276022614
+      },
+      {
+        "location_id": 236,
+        "zone": "Upper East Side North",
+        "trips": 367,
+        "share_of_long_trips": 0.0035896633345722725
+      },
+      {
+        "location_id": 186,
+        "zone": "Penn Station/Madison Sq West",
+        "trips": 350,
+        "share_of_long_trips": 0.0034233846514994423
+      },
+      {
+        "location_id": 68,
+        "zone": "East Chelsea",
+        "trips": 349,
+        "share_of_long_trips": 0.0034136035524951584
+      },
+      {
+        "location_id": 229,
+        "zone": "Sutton Place/Turtle Bay North",
+        "trips": 325,
+        "share_of_long_trips": 0.0031788571763923393
+      },
+      {
+        "location_id": 170,
+        "zone": "Murray Hill",
+        "trips": 317,
+        "share_of_long_trips": 0.0031006083843580666
+      },
+      {
+        "location_id": 158,
+        "zone": "Meatpacking/West Village West",
+        "trips": 302,
+        "share_of_long_trips": 0.0029538918992938045
+      },
+      {
+        "location_id": 151,
+        "zone": "Manhattan Valley",
+        "trips": 296,
+        "share_of_long_trips": 0.0028952053052681
+      },
+      {
+        "location_id": 233,
+        "zone": "UN/Turtle Bay South",
+        "trips": 276,
+        "share_of_long_trips": 0.0026995833251824176
+      },
+      {
+        "location_id": 164,
+        "zone": "Midtown South",
+        "trips": 272,
+        "share_of_long_trips": 0.002660458929165281
+      },
+      {
+        "location_id": 88,
+        "zone": "Financial District South",
+        "trips": 240,
+        "share_of_long_trips": 0.002347463761028189
+      },
+      {
+        "location_id": 263,
+        "zone": "Yorkville West",
+        "trips": 236,
+        "share_of_long_trips": 0.0023083393650110526
+      },
+      {
+        "location_id": 100,
+        "zone": "Garment District",
+        "trips": 231,
+        "share_of_long_trips": 0.002259433869989632
+      },
+      {
+        "location_id": 75,
+        "zone": "East Harlem South",
+        "trips": 197,
+        "share_of_long_trips": 0.0019268765038439719
+      },
+      {
+        "location_id": 262,
+        "zone": "Yorkville East",
+        "trips": 189,
+        "share_of_long_trips": 0.001848627711809699
+      },
+      {
+        "location_id": 50,
+        "zone": "Clinton West",
+        "trips": 179,
+        "share_of_long_trips": 0.0017508167217668577
+      },
+      {
+        "location_id": 166,
+        "zone": "Morningside Heights",
+        "trips": 176,
+        "share_of_long_trips": 0.0017214734247540055
+      },
+      {
+        "location_id": 79,
+        "zone": "East Village",
+        "trips": 174,
+        "share_of_long_trips": 0.001701911226745437
+      },
+      {
+        "location_id": 107,
+        "zone": "Gramercy",
+        "trips": 166,
+        "share_of_long_trips": 0.001623662434711164
+      },
+      {
+        "location_id": 125,
+        "zone": "Hudson Sq",
+        "trips": 140,
+        "share_of_long_trips": 0.001369353860599777
+      },
+      {
+        "location_id": 90,
+        "zone": "Flatiron",
+        "trips": 134,
+        "share_of_long_trips": 0.0013106672665740722
+      },
+      {
+        "location_id": 234,
+        "zone": "Union Sq",
+        "trips": 128,
+        "share_of_long_trips": 0.0012519806725483675
+      },
+      {
+        "location_id": 249,
+        "zone": "West Village",
+        "trips": 125,
+        "share_of_long_trips": 0.0012226373755355152
+      },
+      {
+        "location_id": 246,
+        "zone": "West Chelsea/Hudson Yards",
+        "trips": 124,
+        "share_of_long_trips": 0.001212856276531231
+      },
+      {
+        "location_id": 148,
+        "zone": "Lower East Side",
+        "trips": 122,
+        "share_of_long_trips": 0.0011932940785226629
+      },
+      {
+        "location_id": 10,
+        "zone": "Baisley Park",
+        "trips": 107,
+        "share_of_long_trips": 0.001046577593458401
+      },
+      {
+        "location_id": 210,
+        "zone": "Sheepshead Bay",
+        "trips": 107,
+        "share_of_long_trips": 0.001046577593458401
+      },
+      {
+        "location_id": 24,
+        "zone": "Bloomingdale",
+        "trips": 103,
+        "share_of_long_trips": 0.0010074531974412645
+      },
+      {
+        "location_id": 219,
+        "zone": "Springfield Gardens South",
+        "trips": 100,
+        "share_of_long_trips": 0.0009781099004284122
+      },
+      {
+        "location_id": 211,
+        "zone": "SoHo",
+        "trips": 95,
+        "share_of_long_trips": 0.0009292044054069915
+      },
+      {
+        "location_id": 117,
+        "zone": "Hammels/Arverne",
+        "trips": 93,
+        "share_of_long_trips": 0.0009096422073984233
+      },
+      {
+        "location_id": 137,
+        "zone": "Kips Bay",
+        "trips": 93,
+        "share_of_long_trips": 0.0009096422073984233
+      },
+      {
+        "location_id": 86,
+        "zone": "Far Rockaway",
+        "trips": 92,
+        "share_of_long_trips": 0.0008998611083941392
+      },
+      {
+        "location_id": 216,
+        "zone": "South Ozone Park",
+        "trips": 84,
+        "share_of_long_trips": 0.0008216123163598662
+      },
+      {
+        "location_id": 5,
+        "zone": "Arden Heights",
+        "trips": 79,
+        "share_of_long_trips": 0.0007727068213384456
+      },
+      {
+        "location_id": 235,
+        "zone": "University Heights/Morris Heights",
+        "trips": 79,
+        "share_of_long_trips": 0.0007727068213384456
+      },
+      {
+        "location_id": 244,
+        "zone": "Washington Heights South",
+        "trips": 78,
+        "share_of_long_trips": 0.0007629257223341615
+      },
+      {
+        "location_id": 209,
+        "zone": "Seaport",
+        "trips": 76,
+        "share_of_long_trips": 0.0007433635243255932
+      },
+      {
+        "location_id": 114,
+        "zone": "Greenwich Village South",
+        "trips": 75,
+        "share_of_long_trips": 0.0007335824253213091
+      },
+      {
+        "location_id": 144,
+        "zone": "Little Italy/NoLiTa",
+        "trips": 73,
+        "share_of_long_trips": 0.0007140202273127409
+      },
+      {
+        "location_id": 39,
+        "zone": "Canarsie",
+        "trips": 72,
+        "share_of_long_trips": 0.0007042391283084567
+      },
+      {
+        "location_id": 223,
+        "zone": "Steinway",
+        "trips": 72,
+        "share_of_long_trips": 0.0007042391283084567
+      },
+      {
+        "location_id": 23,
+        "zone": "Bloomfield/Emerson Hill",
+        "trips": 68,
+        "share_of_long_trips": 0.0006651147322913202
+      },
+      {
+        "location_id": 113,
+        "zone": "Greenwich Village North",
+        "trips": 66,
+        "share_of_long_trips": 0.000645552534282752
+      },
+      {
+        "location_id": 41,
+        "zone": "Central Harlem",
+        "trips": 58,
+        "share_of_long_trips": 0.0005673037422484791
+      },
+      {
+        "location_id": 55,
+        "zone": "Coney Island",
+        "trips": 55,
+        "share_of_long_trips": 0.0005379604452356267
+      },
+      {
+        "location_id": 74,
+        "zone": "East Harlem North",
+        "trips": 55,
+        "share_of_long_trips": 0.0005379604452356267
+      },
+      {
+        "location_id": 44,
+        "zone": "Charleston/Tottenville",
+        "trips": 46,
+        "share_of_long_trips": 0.0004499305541970696
+      },
+      {
+        "location_id": 129,
+        "zone": "Jackson Heights",
+        "trips": 44,
+        "share_of_long_trips": 0.00043036835618850137
+      },
+      {
+        "location_id": 254,
+        "zone": "Williamsbridge/Olinville",
+        "trips": 44,
+        "share_of_long_trips": 0.00043036835618850137
+      },
+      {
+        "location_id": 108,
+        "zone": "Gravesend",
+        "trips": 41,
+        "share_of_long_trips": 0.000401025059175649
+      },
+      {
+        "location_id": 136,
+        "zone": "Kingsbridge Heights",
+        "trips": 41,
+        "share_of_long_trips": 0.000401025059175649
+      },
+      {
+        "location_id": 116,
+        "zone": "Hamilton Heights",
+        "trips": 40,
+        "share_of_long_trips": 0.00039124396017136483
+      },
+      {
+        "location_id": 45,
+        "zone": "Chinatown",
+        "trips": 38,
+        "share_of_long_trips": 0.0003716817621627966
+      },
+      {
+        "location_id": 14,
+        "zone": "Bay Ridge",
+        "trips": 36,
+        "share_of_long_trips": 0.00035211956415422835
+      },
+      {
+        "location_id": 42,
+        "zone": "Central Harlem North",
+        "trips": 35,
+        "share_of_long_trips": 0.00034233846514994425
+      },
+      {
+        "location_id": 65,
+        "zone": "Downtown Brooklyn/MetroTech",
+        "trips": 32,
+        "share_of_long_trips": 0.00031299516813709186
+      },
+      {
+        "location_id": 152,
+        "zone": "Manhattanville",
+        "trips": 31,
+        "share_of_long_trips": 0.00030321406913280777
+      },
+      {
+        "location_id": 243,
+        "zone": "Washington Heights North",
+        "trips": 31,
+        "share_of_long_trips": 0.00030321406913280777
+      },
+      {
+        "location_id": 33,
+        "zone": "Brooklyn Heights",
+        "trips": 30,
+        "share_of_long_trips": 0.0002934329701285236
+      },
+      {
+        "location_id": 232,
+        "zone": "Two Bridges/Seward Park",
+        "trips": 30,
+        "share_of_long_trips": 0.0002934329701285236
+      },
+      {
+        "location_id": 51,
+        "zone": "Co-Op City",
+        "trips": 29,
+        "share_of_long_trips": 0.00028365187112423953
+      },
+      {
+        "location_id": 119,
+        "zone": "Highbridge",
+        "trips": 29,
+        "share_of_long_trips": 0.00028365187112423953
+      },
+      {
+        "location_id": 12,
+        "zone": "Battery Park",
+        "trips": 28,
+        "share_of_long_trips": 0.0002738707721199554
+      },
+      {
+        "location_id": 155,
+        "zone": "Marine Park/Mill Basin",
+        "trips": 28,
+        "share_of_long_trips": 0.0002738707721199554
+      },
+      {
+        "location_id": 203,
+        "zone": "Rosedale",
+        "trips": 25,
+        "share_of_long_trips": 0.00024452747510710304
+      },
+      {
+        "location_id": 215,
+        "zone": "South Jamaica",
+        "trips": 25,
+        "share_of_long_trips": 0.00024452747510710304
+      },
+      {
+        "location_id": 29,
+        "zone": "Brighton Beach",
+        "trips": 24,
+        "share_of_long_trips": 0.00023474637610281892
+      },
+      {
+        "location_id": 181,
+        "zone": "Park Slope",
+        "trips": 24,
+        "share_of_long_trips": 0.00023474637610281892
+      },
+      {
+        "location_id": 226,
+        "zone": "Sunnyside",
+        "trips": 24,
+        "share_of_long_trips": 0.00023474637610281892
+      },
+      {
+        "location_id": 93,
+        "zone": "Flushing Meadows-Corona Park",
+        "trips": 23,
+        "share_of_long_trips": 0.0002249652770985348
+      },
+      {
+        "location_id": 124,
+        "zone": "Howard Beach",
+        "trips": 23,
+        "share_of_long_trips": 0.0002249652770985348
+      },
+      {
+        "location_id": 127,
+        "zone": "Inwood",
+        "trips": 23,
+        "share_of_long_trips": 0.0002249652770985348
+      },
+      {
+        "location_id": 193,
+        "zone": "Queensbridge/Ravenswood",
+        "trips": 23,
+        "share_of_long_trips": 0.0002249652770985348
+      },
+      {
+        "location_id": 195,
+        "zone": "Red Hook",
+        "trips": 22,
+        "share_of_long_trips": 0.00021518417809425068
+      },
+      {
+        "location_id": 201,
+        "zone": "Rockaway Park",
+        "trips": 22,
+        "share_of_long_trips": 0.00021518417809425068
+      },
+      {
+        "location_id": 7,
+        "zone": "Astoria",
+        "trips": 21,
+        "share_of_long_trips": 0.00020540307908996656
+      },
+      {
+        "location_id": 76,
+        "zone": "East New York",
+        "trips": 21,
+        "share_of_long_trips": 0.00020540307908996656
+      },
+      {
+        "location_id": 1,
+        "zone": "Newark Airport",
+        "trips": 20,
+        "share_of_long_trips": 0.00019562198008568241
+      },
+      {
+        "location_id": 40,
+        "zone": "Carroll Gardens",
+        "trips": 20,
+        "share_of_long_trips": 0.00019562198008568241
+      },
+      {
+        "location_id": 145,
+        "zone": "Long Island City/Hunters Point",
+        "trips": 19,
+        "share_of_long_trips": 0.0001858408810813983
+      },
+      {
+        "location_id": 28,
+        "zone": "Briarwood/Jamaica Hills",
+        "trips": 18,
+        "share_of_long_trips": 0.00017605978207711417
+      },
+      {
+        "location_id": 38,
+        "zone": "Cambria Heights",
+        "trips": 18,
+        "share_of_long_trips": 0.00017605978207711417
+      },
+      {
+        "location_id": 174,
+        "zone": "Norwood",
+        "trips": 18,
+        "share_of_long_trips": 0.00017605978207711417
+      },
+      {
+        "location_id": 224,
+        "zone": "Stuy Town/Peter Cooper Village",
+        "trips": 18,
+        "share_of_long_trips": 0.00017605978207711417
+      },
+      {
+        "location_id": 20,
+        "zone": "Belmont",
+        "trips": 16,
+        "share_of_long_trips": 0.00015649758406854593
+      },
+      {
+        "location_id": 78,
+        "zone": "East Tremont",
+        "trips": 16,
+        "share_of_long_trips": 0.00015649758406854593
+      },
+      {
+        "location_id": 97,
+        "zone": "Fort Greene",
+        "trips": 16,
+        "share_of_long_trips": 0.00015649758406854593
+      },
+      {
+        "location_id": 18,
+        "zone": "Bedford Park",
+        "trips": 15,
+        "share_of_long_trips": 0.0001467164850642618
+      },
+      {
+        "location_id": 62,
+        "zone": "Crown Heights South",
+        "trips": 15,
+        "share_of_long_trips": 0.0001467164850642618
+      },
+      {
+        "location_id": 66,
+        "zone": "DUMBO/Vinegar Hill",
+        "trips": 15,
+        "share_of_long_trips": 0.0001467164850642618
+      },
+      {
+        "location_id": 130,
+        "zone": "Jamaica",
+        "trips": 15,
+        "share_of_long_trips": 0.0001467164850642618
+      },
+      {
+        "location_id": 16,
+        "zone": "Bayside",
+        "trips": 14,
+        "share_of_long_trips": 0.0001369353860599777
+      },
+      {
+        "location_id": 22,
+        "zone": "Bensonhurst West",
+        "trips": 14,
+        "share_of_long_trips": 0.0001369353860599777
+      },
+      {
+        "location_id": 101,
+        "zone": "Glen Oaks",
+        "trips": 14,
+        "share_of_long_trips": 0.0001369353860599777
+      },
+      {
+        "location_id": 188,
+        "zone": "Prospect-Lefferts Gardens",
+        "trips": 14,
+        "share_of_long_trips": 0.0001369353860599777
+      },
+      {
+        "location_id": 213,
+        "zone": "Soundview/Castle Hill",
+        "trips": 14,
+        "share_of_long_trips": 0.0001369353860599777
+      },
+      {
+        "location_id": 260,
+        "zone": "Woodside",
+        "trips": 14,
+        "share_of_long_trips": 0.0001369353860599777
+      },
+      {
+        "location_id": 52,
+        "zone": "Cobble Hill",
+        "trips": 13,
+        "share_of_long_trips": 0.00012715428705569357
+      },
+      {
+        "location_id": 89,
+        "zone": "Flatbush/Ditmas Park",
+        "trips": 13,
+        "share_of_long_trips": 0.00012715428705569357
+      },
+      {
+        "location_id": 169,
+        "zone": "Mount Hope",
+        "trips": 13,
+        "share_of_long_trips": 0.00012715428705569357
+      },
+      {
+        "location_id": 25,
+        "zone": "Boerum Hill",
+        "trips": 12,
+        "share_of_long_trips": 0.00011737318805140946
+      },
+      {
+        "location_id": 26,
+        "zone": "Borough Park",
+        "trips": 12,
+        "share_of_long_trips": 0.00011737318805140946
+      },
+      {
+        "location_id": 91,
+        "zone": "Flatlands",
+        "trips": 12,
+        "share_of_long_trips": 0.00011737318805140946
+      },
+      {
+        "location_id": 139,
+        "zone": "Laurelton",
+        "trips": 12,
+        "share_of_long_trips": 0.00011737318805140946
+      },
+      {
+        "location_id": 194,
+        "zone": "Randalls Island",
+        "trips": 12,
+        "share_of_long_trips": 0.00011737318805140946
+      },
+      {
+        "location_id": 241,
+        "zone": "Van Cortlandt Village",
+        "trips": 12,
+        "share_of_long_trips": 0.00011737318805140946
+      },
+      {
+        "location_id": 247,
+        "zone": "West Concourse",
+        "trips": 12,
+        "share_of_long_trips": 0.00011737318805140946
+      },
+      {
+        "location_id": 4,
+        "zone": "Alphabet City",
+        "trips": 11,
+        "share_of_long_trips": 0.00010759208904712534
+      },
+      {
+        "location_id": 21,
+        "zone": "Bensonhurst East",
+        "trips": 11,
+        "share_of_long_trips": 0.00010759208904712534
+      },
+      {
+        "location_id": 92,
+        "zone": "Flushing",
+        "trips": 11,
+        "share_of_long_trips": 0.00010759208904712534
+      },
+      {
+        "location_id": 146,
+        "zone": "Long Island City/Queens Plaza",
+        "trips": 11,
+        "share_of_long_trips": 0.00010759208904712534
+      },
+      {
+        "location_id": 185,
+        "zone": "Pelham Parkway",
+        "trips": 11,
+        "share_of_long_trips": 0.00010759208904712534
+      },
+      {
+        "location_id": 220,
+        "zone": "Spuyten Duyvil/Kingsbridge",
+        "trips": 11,
+        "share_of_long_trips": 0.00010759208904712534
+      },
+      {
+        "location_id": 168,
+        "zone": "Mott Haven/Port Morris",
+        "trips": 10,
+        "share_of_long_trips": 9.781099004284121e-05
+      },
+      {
+        "location_id": 222,
+        "zone": "Starrett City",
+        "trips": 10,
+        "share_of_long_trips": 9.781099004284121e-05
+      },
+      {
+        "location_id": 228,
+        "zone": "Sunset Park West",
+        "trips": 10,
+        "share_of_long_trips": 9.781099004284121e-05
+      },
+      {
+        "location_id": 248,
+        "zone": "West Farms/Bronx River",
+        "trips": 10,
+        "share_of_long_trips": 9.781099004284121e-05
+      },
+      {
+        "location_id": 259,
+        "zone": "Woodlawn/Wakefield",
+        "trips": 10,
+        "share_of_long_trips": 9.781099004284121e-05
+      },
+      {
+        "location_id": 11,
+        "zone": "Bath Beach",
+        "trips": 9,
+        "share_of_long_trips": 8.802989103855709e-05
+      },
+      {
+        "location_id": 32,
+        "zone": "Bronxdale",
+        "trips": 9,
+        "share_of_long_trips": 8.802989103855709e-05
+      },
+      {
+        "location_id": 61,
+        "zone": "Crown Heights North",
+        "trips": 9,
+        "share_of_long_trips": 8.802989103855709e-05
+      },
+      {
+        "location_id": 159,
+        "zone": "Melrose South",
+        "trips": 9,
+        "share_of_long_trips": 8.802989103855709e-05
+      },
+      {
+        "location_id": 85,
+        "zone": "Erasmus",
+        "trips": 8,
+        "share_of_long_trips": 7.824879203427297e-05
+      },
+      {
+        "location_id": 134,
+        "zone": "Kew Gardens",
+        "trips": 8,
+        "share_of_long_trips": 7.824879203427297e-05
+      },
+      {
+        "location_id": 167,
+        "zone": "Morrisania/Melrose",
+        "trips": 8,
+        "share_of_long_trips": 7.824879203427297e-05
+      },
+      {
+        "location_id": 179,
+        "zone": "Old Astoria",
+        "trips": 8,
+        "share_of_long_trips": 7.824879203427297e-05
+      },
+      {
+        "location_id": 191,
+        "zone": "Queens Village",
+        "trips": 8,
+        "share_of_long_trips": 7.824879203427297e-05
+      },
+      {
+        "location_id": 200,
+        "zone": "Riverdale/North Riverdale/Fieldston",
+        "trips": 8,
+        "share_of_long_trips": 7.824879203427297e-05
+      },
+      {
+        "location_id": 242,
+        "zone": "Van Nest/Morris Park",
+        "trips": 8,
+        "share_of_long_trips": 7.824879203427297e-05
+      },
+      {
+        "location_id": 47,
+        "zone": "Claremont/Bathgate",
+        "trips": 7,
+        "share_of_long_trips": 6.846769302998885e-05
+      },
+      {
+        "location_id": 80,
+        "zone": "East Williamsburg",
+        "trips": 7,
+        "share_of_long_trips": 6.846769302998885e-05
+      },
+      {
+        "location_id": 81,
+        "zone": "Eastchester",
+        "trips": 7,
+        "share_of_long_trips": 6.846769302998885e-05
+      },
+      {
+        "location_id": 120,
+        "zone": "Highbridge Park",
+        "trips": 7,
+        "share_of_long_trips": 6.846769302998885e-05
+      },
+      {
+        "location_id": 150,
+        "zone": "Manhattan Beach",
+        "trips": 7,
+        "share_of_long_trips": 6.846769302998885e-05
+      },
+      {
+        "location_id": 154,
+        "zone": "Marine Park/Floyd Bennett Field",
+        "trips": 7,
+        "share_of_long_trips": 6.846769302998885e-05
+      },
+      {
+        "location_id": 218,
+        "zone": "Springfield Gardens North",
+        "trips": 7,
+        "share_of_long_trips": 6.846769302998885e-05
+      },
+      {
+        "location_id": 252,
+        "zone": "Whitestone",
+        "trips": 7,
+        "share_of_long_trips": 6.846769302998885e-05
+      },
+      {
+        "location_id": 255,
+        "zone": "Williamsburg (North Side)",
+        "trips": 7,
+        "share_of_long_trips": 6.846769302998885e-05
+      },
+      {
+        "location_id": 19,
+        "zone": "Bellerose",
+        "trips": 6,
+        "share_of_long_trips": 5.868659402570473e-05
+      },
+      {
+        "location_id": 60,
+        "zone": "Crotona Park East",
+        "trips": 6,
+        "share_of_long_trips": 5.868659402570473e-05
+      },
+      {
+        "location_id": 71,
+        "zone": "East Flatbush/Farragut",
+        "trips": 6,
+        "share_of_long_trips": 5.868659402570473e-05
+      },
+      {
+        "location_id": 112,
+        "zone": "Greenpoint",
+        "trips": 6,
+        "share_of_long_trips": 5.868659402570473e-05
+      },
+      {
+        "location_id": 149,
+        "zone": "Madison",
+        "trips": 6,
+        "share_of_long_trips": 5.868659402570473e-05
+      },
+      {
+        "location_id": 171,
+        "zone": "Murray Hill-Queens",
+        "trips": 6,
+        "share_of_long_trips": 5.868659402570473e-05
+      },
+      {
+        "location_id": 197,
+        "zone": "Richmond Hill",
+        "trips": 6,
+        "share_of_long_trips": 5.868659402570473e-05
+      },
+      {
+        "location_id": 3,
+        "zone": "Allerton/Pelham Gardens",
+        "trips": 5,
+        "share_of_long_trips": 4.8905495021420604e-05
+      },
+      {
+        "location_id": 64,
+        "zone": "Douglaston",
+        "trips": 5,
+        "share_of_long_trips": 4.8905495021420604e-05
+      },
+      {
+        "location_id": 69,
+        "zone": "East Concourse/Concourse Village",
+        "trips": 5,
+        "share_of_long_trips": 4.8905495021420604e-05
+      },
+      {
+        "location_id": 95,
+        "zone": "Forest Hills",
+        "trips": 5,
+        "share_of_long_trips": 4.8905495021420604e-05
+      },
+      {
+        "location_id": 123,
+        "zone": "Homecrest",
+        "trips": 5,
+        "share_of_long_trips": 4.8905495021420604e-05
+      },
+      {
+        "location_id": 133,
+        "zone": "Kensington",
+        "trips": 5,
+        "share_of_long_trips": 4.8905495021420604e-05
+      },
+      {
+        "location_id": 156,
+        "zone": "Mariners Harbor",
+        "trips": 5,
+        "share_of_long_trips": 4.8905495021420604e-05
+      },
+      {
+        "location_id": 177,
+        "zone": "Ocean Hill",
+        "trips": 5,
+        "share_of_long_trips": 4.8905495021420604e-05
+      },
+      {
+        "location_id": 205,
+        "zone": "Saint Albans",
+        "trips": 5,
+        "share_of_long_trips": 4.8905495021420604e-05
+      },
+      {
+        "location_id": 207,
+        "zone": "Saint Michaels Cemetery/Woodside",
+        "trips": 5,
+        "share_of_long_trips": 4.8905495021420604e-05
+      },
+      {
+        "location_id": 250,
+        "zone": "Westchester Village/Unionport",
+        "trips": 5,
+        "share_of_long_trips": 4.8905495021420604e-05
+      },
+      {
+        "location_id": 15,
+        "zone": "Bay Terrace/Fort Totten",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 35,
+        "zone": "Brownsville",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 54,
+        "zone": "Columbia Street",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 56,
+        "zone": "Corona",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 106,
+        "zone": "Gowanus",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 118,
+        "zone": "Heartland Village/Todt Hill",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 128,
+        "zone": "Inwood Hill Park",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 153,
+        "zone": "Marble Hill",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 182,
+        "zone": "Parkchester",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 187,
+        "zone": "Port Richmond",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 189,
+        "zone": "Prospect Heights",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 212,
+        "zone": "Soundview/Bruckner",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 253,
+        "zone": "Willets Point",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 256,
+        "zone": "Williamsburg (South Side)",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 258,
+        "zone": "Woodhaven",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 49,
+        "zone": "Clinton Hill",
+        "trips": 3,
+        "share_of_long_trips": 2.9343297012852366e-05
+      },
+      {
+        "location_id": 63,
+        "zone": "Cypress Hills",
+        "trips": 3,
+        "share_of_long_trips": 2.9343297012852366e-05
+      },
+      {
+        "location_id": 67,
+        "zone": "Dyker Heights",
+        "trips": 3,
+        "share_of_long_trips": 2.9343297012852366e-05
+      },
+      {
+        "location_id": 72,
+        "zone": "East Flatbush/Remsen Village",
+        "trips": 3,
+        "share_of_long_trips": 2.9343297012852366e-05
+      },
+      {
+        "location_id": 77,
+        "zone": "East New York/Pennsylvania Avenue",
+        "trips": 3,
+        "share_of_long_trips": 2.9343297012852366e-05
+      },
+      {
+        "location_id": 109,
+        "zone": "Great Kills",
+        "trips": 3,
+        "share_of_long_trips": 2.9343297012852366e-05
+      },
+      {
+        "location_id": 135,
+        "zone": "Kew Gardens Hills",
+        "trips": 3,
+        "share_of_long_trips": 2.9343297012852366e-05
+      },
+      {
+        "location_id": 147,
+        "zone": "Longwood",
+        "trips": 3,
+        "share_of_long_trips": 2.9343297012852366e-05
+      },
+      {
+        "location_id": 165,
+        "zone": "Midwood",
+        "trips": 3,
+        "share_of_long_trips": 2.9343297012852366e-05
+      },
+      {
+        "location_id": 180,
+        "zone": "Ozone Park",
+        "trips": 3,
+        "share_of_long_trips": 2.9343297012852366e-05
+      },
+      {
+        "location_id": 225,
+        "zone": "Stuyvesant Heights",
+        "trips": 3,
+        "share_of_long_trips": 2.9343297012852366e-05
+      },
+      {
+        "location_id": 227,
+        "zone": "Sunset Park East",
+        "trips": 3,
+        "share_of_long_trips": 2.9343297012852366e-05
+      },
+      {
+        "location_id": 257,
+        "zone": "Windsor Terrace",
+        "trips": 3,
+        "share_of_long_trips": 2.9343297012852366e-05
+      },
+      {
+        "location_id": 8,
+        "zone": "Astoria Park",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 37,
+        "zone": "Bushwick South",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 57,
+        "zone": "Corona",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 73,
+        "zone": "East Flushing",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 83,
+        "zone": "Elmhurst/Maspeth",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 98,
+        "zone": "Fresh Meadows",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 121,
+        "zone": "Hillcrest/Pomonok",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 126,
+        "zone": "Hunts Point",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 172,
+        "zone": "New Dorp/Midland Beach",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 173,
+        "zone": "North Corona",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 175,
+        "zone": "Oakland Gardens",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 178,
+        "zone": "Ocean Parkway South",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 183,
+        "zone": "Pelham Bay",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 192,
+        "zone": "Queensboro Hill",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 196,
+        "zone": "Rego Park",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 245,
+        "zone": "West Brighton",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 2,
+        "zone": "Jamaica Bay",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 9,
+        "zone": "Auburndale",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 17,
+        "zone": "Bedford",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 30,
+        "zone": "Broad Channel",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 36,
+        "zone": "Bushwick North",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 82,
+        "zone": "Elmhurst",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 84,
+        "zone": "Eltingville/Annadale/Prince's Bay",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 94,
+        "zone": "Fordham South",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 99,
+        "zone": "Freshkills Park",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 115,
+        "zone": "Grymes Hill/Clifton",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 122,
+        "zone": "Hollis",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 131,
+        "zone": "Jamaica Estates",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 157,
+        "zone": "Maspeth",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 176,
+        "zone": "Oakwood",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 198,
+        "zone": "Ridgewood",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 202,
+        "zone": "Roosevelt Island",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 206,
+        "zone": "Saint George/New Brighton",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 221,
+        "zone": "Stapleton",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 251,
+        "zone": "Westerleigh",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      }
+    ],
+    "dropoffs": [
+      {
+        "location_id": 265,
+        "zone": "Outside of NYC",
+        "trips": 12320,
+        "share_of_long_trips": 0.12050313973278037
+      },
+      {
+        "location_id": 132,
+        "zone": "JFK Airport",
+        "trips": 10854,
+        "share_of_long_trips": 0.10616404859249985
+      },
+      {
+        "location_id": 239,
+        "zone": "Upper West Side South",
+        "trips": 5229,
+        "share_of_long_trips": 0.051145366693401674
+      },
+      {
+        "location_id": 238,
+        "zone": "Upper West Side North",
+        "trips": 3988,
+        "share_of_long_trips": 0.039007022829085074
+      },
+      {
+        "location_id": 1,
+        "zone": "Newark Airport",
+        "trips": 3746,
+        "share_of_long_trips": 0.03663999687004832
+      },
+      {
+        "location_id": 87,
+        "zone": "Financial District North",
+        "trips": 3373,
+        "share_of_long_trips": 0.03299164694145034
+      },
+      {
+        "location_id": 181,
+        "zone": "Park Slope",
+        "trips": 2525,
+        "share_of_long_trips": 0.024697274985817405
+      },
+      {
+        "location_id": 261,
+        "zone": "World Trade Center",
+        "trips": 2490,
+        "share_of_long_trips": 0.02435493652066746
+      },
+      {
+        "location_id": 231,
+        "zone": "TriBeCa/Civic Center",
+        "trips": 2467,
+        "share_of_long_trips": 0.02412997124356893
+      },
+      {
+        "location_id": 142,
+        "zone": "Lincoln Square East",
+        "trips": 2275,
+        "share_of_long_trips": 0.022252000234746376
+      },
+      {
+        "location_id": 13,
+        "zone": "Battery Park City",
+        "trips": 2262,
+        "share_of_long_trips": 0.022124845947690683
+      },
+      {
+        "location_id": 244,
+        "zone": "Washington Heights South",
+        "trips": 1696,
+        "share_of_long_trips": 0.01658874391126587
+      },
+      {
+        "location_id": 141,
+        "zone": "Lenox Hill West",
+        "trips": 1626,
+        "share_of_long_trips": 0.01590406698096598
+      },
+      {
+        "location_id": 143,
+        "zone": "Lincoln Square West",
+        "trips": 1576,
+        "share_of_long_trips": 0.015415012030751775
+      },
+      {
+        "location_id": 243,
+        "zone": "Washington Heights North",
+        "trips": 1548,
+        "share_of_long_trips": 0.01514114125863182
+      },
+      {
+        "location_id": 14,
+        "zone": "Bay Ridge",
+        "trips": 1547,
+        "share_of_long_trips": 0.015131360159627535
+      },
+      {
+        "location_id": 151,
+        "zone": "Manhattan Valley",
+        "trips": 1485,
+        "share_of_long_trips": 0.01452493202136192
+      },
+      {
+        "location_id": 237,
+        "zone": "Upper East Side South",
+        "trips": 1464,
+        "share_of_long_trips": 0.014319528942271953
+      },
+      {
+        "location_id": 140,
+        "zone": "Lenox Hill East",
+        "trips": 1347,
+        "share_of_long_trips": 0.013175140358770711
+      },
+      {
+        "location_id": 230,
+        "zone": "Times Sq/Theatre District",
+        "trips": 1164,
+        "share_of_long_trips": 0.011385199240986717
+      },
+      {
+        "location_id": 209,
+        "zone": "Seaport",
+        "trips": 1113,
+        "share_of_long_trips": 0.010886363191768228
+      },
+      {
+        "location_id": 88,
+        "zone": "Financial District South",
+        "trips": 1079,
+        "share_of_long_trips": 0.010553805825622566
+      },
+      {
+        "location_id": 40,
+        "zone": "Carroll Gardens",
+        "trips": 1072,
+        "share_of_long_trips": 0.010485338132592578
+      },
+      {
+        "location_id": 163,
+        "zone": "Midtown North",
+        "trips": 942,
+        "share_of_long_trips": 0.009213795262035642
+      },
+      {
+        "location_id": 228,
+        "zone": "Sunset Park West",
+        "trips": 884,
+        "share_of_long_trips": 0.008646491519787164
+      },
+      {
+        "location_id": 48,
+        "zone": "Clinton East",
+        "trips": 818,
+        "share_of_long_trips": 0.008000938985504412
+      },
+      {
+        "location_id": 236,
+        "zone": "Upper East Side North",
+        "trips": 809,
+        "share_of_long_trips": 0.007912909094465854
+      },
+      {
+        "location_id": 264,
+        "zone": "Unknown zone (264)",
+        "trips": 777,
+        "share_of_long_trips": 0.007599913926328763
+      },
+      {
+        "location_id": 26,
+        "zone": "Borough Park",
+        "trips": 734,
+        "share_of_long_trips": 0.007179326669144545
+      },
+      {
+        "location_id": 127,
+        "zone": "Inwood",
+        "trips": 719,
+        "share_of_long_trips": 0.007032610184080283
+      },
+      {
+        "location_id": 257,
+        "zone": "Windsor Terrace",
+        "trips": 681,
+        "share_of_long_trips": 0.006660928421917487
+      },
+      {
+        "location_id": 33,
+        "zone": "Brooklyn Heights",
+        "trips": 597,
+        "share_of_long_trips": 0.005839316105557621
+      },
+      {
+        "location_id": 161,
+        "zone": "Midtown Center",
+        "trips": 582,
+        "share_of_long_trips": 0.0056925996204933585
+      },
+      {
+        "location_id": 220,
+        "zone": "Spuyten Duyvil/Kingsbridge",
+        "trips": 580,
+        "share_of_long_trips": 0.005673037422484791
+      },
+      {
+        "location_id": 200,
+        "zone": "Riverdale/North Riverdale/Fieldston",
+        "trips": 513,
+        "share_of_long_trips": 0.005017703789197754
+      },
+      {
+        "location_id": 125,
+        "zone": "Hudson Sq",
+        "trips": 510,
+        "share_of_long_trips": 0.004988360492184902
+      },
+      {
+        "location_id": 25,
+        "zone": "Boerum Hill",
+        "trips": 494,
+        "share_of_long_trips": 0.004831862908116356
+      },
+      {
+        "location_id": 43,
+        "zone": "Central Park",
+        "trips": 486,
+        "share_of_long_trips": 0.004753614116082083
+      },
+      {
+        "location_id": 52,
+        "zone": "Cobble Hill",
+        "trips": 477,
+        "share_of_long_trips": 0.004665584225043526
+      },
+      {
+        "location_id": 166,
+        "zone": "Morningside Heights",
+        "trips": 441,
+        "share_of_long_trips": 0.004313464660889298
+      },
+      {
+        "location_id": 211,
+        "zone": "SoHo",
+        "trips": 437,
+        "share_of_long_trips": 0.004274340264872161
+      },
+      {
+        "location_id": 229,
+        "zone": "Sutton Place/Turtle Bay North",
+        "trips": 434,
+        "share_of_long_trips": 0.004244996967859308
+      },
+      {
+        "location_id": 158,
+        "zone": "Meatpacking/West Village West",
+        "trips": 421,
+        "share_of_long_trips": 0.004117842680803615
+      },
+      {
+        "location_id": 68,
+        "zone": "East Chelsea",
+        "trips": 406,
+        "share_of_long_trips": 0.003971126195739353
+      },
+      {
+        "location_id": 241,
+        "zone": "Van Cortlandt Village",
+        "trips": 398,
+        "share_of_long_trips": 0.00389287740370508
+      },
+      {
+        "location_id": 148,
+        "zone": "Lower East Side",
+        "trips": 392,
+        "share_of_long_trips": 0.0038341908096793755
+      },
+      {
+        "location_id": 227,
+        "zone": "Sunset Park East",
+        "trips": 392,
+        "share_of_long_trips": 0.0038341908096793755
+      },
+      {
+        "location_id": 106,
+        "zone": "Gowanus",
+        "trips": 388,
+        "share_of_long_trips": 0.003795066413662239
+      },
+      {
+        "location_id": 162,
+        "zone": "Midtown East",
+        "trips": 368,
+        "share_of_long_trips": 0.003599444433576557
+      },
+      {
+        "location_id": 254,
+        "zone": "Williamsbridge/Olinville",
+        "trips": 337,
+        "share_of_long_trips": 0.003296230364443749
+      },
+      {
+        "location_id": 18,
+        "zone": "Bedford Park",
+        "trips": 335,
+        "share_of_long_trips": 0.0032766681664351807
+      },
+      {
+        "location_id": 235,
+        "zone": "University Heights/Morris Heights",
+        "trips": 335,
+        "share_of_long_trips": 0.0032766681664351807
+      },
+      {
+        "location_id": 24,
+        "zone": "Bloomingdale",
+        "trips": 330,
+        "share_of_long_trips": 0.00322776267141376
+      },
+      {
+        "location_id": 249,
+        "zone": "West Village",
+        "trips": 329,
+        "share_of_long_trips": 0.003217981572409476
+      },
+      {
+        "location_id": 210,
+        "zone": "Sheepshead Bay",
+        "trips": 315,
+        "share_of_long_trips": 0.0030810461863494984
+      },
+      {
+        "location_id": 195,
+        "zone": "Red Hook",
+        "trips": 314,
+        "share_of_long_trips": 0.003071265087345214
+      },
+      {
+        "location_id": 116,
+        "zone": "Hamilton Heights",
+        "trips": 311,
+        "share_of_long_trips": 0.0030419217903323616
+      },
+      {
+        "location_id": 50,
+        "zone": "Clinton West",
+        "trips": 305,
+        "share_of_long_trips": 0.002983235196306657
+      },
+      {
+        "location_id": 65,
+        "zone": "Downtown Brooklyn/MetroTech",
+        "trips": 297,
+        "share_of_long_trips": 0.0029049864042723843
+      },
+      {
+        "location_id": 259,
+        "zone": "Woodlawn/Wakefield",
+        "trips": 291,
+        "share_of_long_trips": 0.0028462998102466793
+      },
+      {
+        "location_id": 263,
+        "zone": "Yorkville West",
+        "trips": 288,
+        "share_of_long_trips": 0.0028169565132338268
+      },
+      {
+        "location_id": 79,
+        "zone": "East Village",
+        "trips": 274,
+        "share_of_long_trips": 0.0026800211271738495
+      },
+      {
+        "location_id": 86,
+        "zone": "Far Rockaway",
+        "trips": 272,
+        "share_of_long_trips": 0.002660458929165281
+      },
+      {
+        "location_id": 144,
+        "zone": "Little Italy/NoLiTa",
+        "trips": 270,
+        "share_of_long_trips": 0.0026408967311567126
+      },
+      {
+        "location_id": 54,
+        "zone": "Columbia Street",
+        "trips": 268,
+        "share_of_long_trips": 0.0026213345331481445
+      },
+      {
+        "location_id": 232,
+        "zone": "Two Bridges/Seward Park",
+        "trips": 262,
+        "share_of_long_trips": 0.00256264793912244
+      },
+      {
+        "location_id": 136,
+        "zone": "Kingsbridge Heights",
+        "trips": 255,
+        "share_of_long_trips": 0.002494180246092451
+      },
+      {
+        "location_id": 138,
+        "zone": "LaGuardia Airport",
+        "trips": 253,
+        "share_of_long_trips": 0.002474618048083883
+      },
+      {
+        "location_id": 169,
+        "zone": "Mount Hope",
+        "trips": 251,
+        "share_of_long_trips": 0.0024550558500753147
+      },
+      {
+        "location_id": 117,
+        "zone": "Hammels/Arverne",
+        "trips": 249,
+        "share_of_long_trips": 0.002435493652066746
+      },
+      {
+        "location_id": 39,
+        "zone": "Canarsie",
+        "trips": 242,
+        "share_of_long_trips": 0.002367025959036757
+      },
+      {
+        "location_id": 174,
+        "zone": "Norwood",
+        "trips": 238,
+        "share_of_long_trips": 0.002327901563019621
+      },
+      {
+        "location_id": 45,
+        "zone": "Chinatown",
+        "trips": 235,
+        "share_of_long_trips": 0.0022985582660067687
+      },
+      {
+        "location_id": 55,
+        "zone": "Coney Island",
+        "trips": 232,
+        "share_of_long_trips": 0.0022692149689939162
+      },
+      {
+        "location_id": 90,
+        "zone": "Flatiron",
+        "trips": 225,
+        "share_of_long_trips": 0.0022007472759639274
+      },
+      {
+        "location_id": 164,
+        "zone": "Midtown South",
+        "trips": 223,
+        "share_of_long_trips": 0.002181185077955359
+      },
+      {
+        "location_id": 67,
+        "zone": "Dyker Heights",
+        "trips": 214,
+        "share_of_long_trips": 0.002093155186916802
+      },
+      {
+        "location_id": 23,
+        "zone": "Bloomfield/Emerson Hill",
+        "trips": 213,
+        "share_of_long_trips": 0.002083374087912518
+      },
+      {
+        "location_id": 100,
+        "zone": "Garment District",
+        "trips": 211,
+        "share_of_long_trips": 0.0020638118899039496
+      },
+      {
+        "location_id": 97,
+        "zone": "Fort Greene",
+        "trips": 207,
+        "share_of_long_trips": 0.0020246874938868132
+      },
+      {
+        "location_id": 155,
+        "zone": "Marine Park/Mill Basin",
+        "trips": 205,
+        "share_of_long_trips": 0.002005125295878245
+      },
+      {
+        "location_id": 201,
+        "zone": "Rockaway Park",
+        "trips": 204,
+        "share_of_long_trips": 0.0019953441968739607
+      },
+      {
+        "location_id": 262,
+        "zone": "Yorkville East",
+        "trips": 202,
+        "share_of_long_trips": 0.0019757819988653925
+      },
+      {
+        "location_id": 133,
+        "zone": "Kensington",
+        "trips": 188,
+        "share_of_long_trips": 0.0018388466128054148
+      },
+      {
+        "location_id": 89,
+        "zone": "Flatbush/Ditmas Park",
+        "trips": 187,
+        "share_of_long_trips": 0.0018290655138011307
+      },
+      {
+        "location_id": 29,
+        "zone": "Brighton Beach",
+        "trips": 181,
+        "share_of_long_trips": 0.001770378919775426
+      },
+      {
+        "location_id": 189,
+        "zone": "Prospect Heights",
+        "trips": 180,
+        "share_of_long_trips": 0.0017605978207711418
+      },
+      {
+        "location_id": 51,
+        "zone": "Co-Op City",
+        "trips": 179,
+        "share_of_long_trips": 0.0017508167217668577
+      },
+      {
+        "location_id": 113,
+        "zone": "Greenwich Village North",
+        "trips": 178,
+        "share_of_long_trips": 0.0017410356227625736
+      },
+      {
+        "location_id": 170,
+        "zone": "Murray Hill",
+        "trips": 172,
+        "share_of_long_trips": 0.0016823490287368689
+      },
+      {
+        "location_id": 107,
+        "zone": "Gramercy",
+        "trips": 170,
+        "share_of_long_trips": 0.0016627868307283007
+      },
+      {
+        "location_id": 186,
+        "zone": "Penn Station/Madison Sq West",
+        "trips": 166,
+        "share_of_long_trips": 0.001623662434711164
+      },
+      {
+        "location_id": 247,
+        "zone": "West Concourse",
+        "trips": 165,
+        "share_of_long_trips": 0.00161388133570688
+      },
+      {
+        "location_id": 69,
+        "zone": "East Concourse/Concourse Village",
+        "trips": 162,
+        "share_of_long_trips": 0.0015845380386940277
+      },
+      {
+        "location_id": 75,
+        "zone": "East Harlem South",
+        "trips": 162,
+        "share_of_long_trips": 0.0015845380386940277
+      },
+      {
+        "location_id": 246,
+        "zone": "West Chelsea/Hudson Yards",
+        "trips": 161,
+        "share_of_long_trips": 0.0015747569396897436
+      },
+      {
+        "location_id": 49,
+        "zone": "Clinton Hill",
+        "trips": 160,
+        "share_of_long_trips": 0.0015649758406854593
+      },
+      {
+        "location_id": 20,
+        "zone": "Belmont",
+        "trips": 153,
+        "share_of_long_trips": 0.0014965081476554707
+      },
+      {
+        "location_id": 206,
+        "zone": "Saint George/New Brighton",
+        "trips": 149,
+        "share_of_long_trips": 0.001457383751638334
+      },
+      {
+        "location_id": 66,
+        "zone": "DUMBO/Vinegar Hill",
+        "trips": 144,
+        "share_of_long_trips": 0.0014084782566169134
+      },
+      {
+        "location_id": 123,
+        "zone": "Homecrest",
+        "trips": 137,
+        "share_of_long_trips": 0.0013400105635869247
+      },
+      {
+        "location_id": 234,
+        "zone": "Union Sq",
+        "trips": 136,
+        "share_of_long_trips": 0.0013302294645826404
+      },
+      {
+        "location_id": 22,
+        "zone": "Bensonhurst West",
+        "trips": 135,
+        "share_of_long_trips": 0.0013204483655783563
+      },
+      {
+        "location_id": 94,
+        "zone": "Fordham South",
+        "trips": 130,
+        "share_of_long_trips": 0.0012715428705569359
+      },
+      {
+        "location_id": 255,
+        "zone": "Williamsburg (North Side)",
+        "trips": 129,
+        "share_of_long_trips": 0.0012617617715526518
+      },
+      {
+        "location_id": 150,
+        "zone": "Manhattan Beach",
+        "trips": 128,
+        "share_of_long_trips": 0.0012519806725483675
+      },
+      {
+        "location_id": 114,
+        "zone": "Greenwich Village South",
+        "trips": 125,
+        "share_of_long_trips": 0.0012226373755355152
+      },
+      {
+        "location_id": 233,
+        "zone": "UN/Turtle Bay South",
+        "trips": 122,
+        "share_of_long_trips": 0.0011932940785226629
+      },
+      {
+        "location_id": 42,
+        "zone": "Central Harlem North",
+        "trips": 119,
+        "share_of_long_trips": 0.0011639507815098104
+      },
+      {
+        "location_id": 91,
+        "zone": "Flatlands",
+        "trips": 117,
+        "share_of_long_trips": 0.0011443885835012422
+      },
+      {
+        "location_id": 188,
+        "zone": "Prospect-Lefferts Gardens",
+        "trips": 117,
+        "share_of_long_trips": 0.0011443885835012422
+      },
+      {
+        "location_id": 256,
+        "zone": "Williamsburg (South Side)",
+        "trips": 115,
+        "share_of_long_trips": 0.001124826385492674
+      },
+      {
+        "location_id": 119,
+        "zone": "Highbridge",
+        "trips": 114,
+        "share_of_long_trips": 0.00111504528648839
+      },
+      {
+        "location_id": 44,
+        "zone": "Charleston/Tottenville",
+        "trips": 110,
+        "share_of_long_trips": 0.0010759208904712533
+      },
+      {
+        "location_id": 108,
+        "zone": "Gravesend",
+        "trips": 110,
+        "share_of_long_trips": 0.0010759208904712533
+      },
+      {
+        "location_id": 61,
+        "zone": "Crown Heights North",
+        "trips": 109,
+        "share_of_long_trips": 0.0010661397914669692
+      },
+      {
+        "location_id": 81,
+        "zone": "Eastchester",
+        "trips": 106,
+        "share_of_long_trips": 0.001036796494454117
+      },
+      {
+        "location_id": 118,
+        "zone": "Heartland Village/Todt Hill",
+        "trips": 104,
+        "share_of_long_trips": 0.0010172342964455486
+      },
+      {
+        "location_id": 149,
+        "zone": "Madison",
+        "trips": 104,
+        "share_of_long_trips": 0.0010172342964455486
+      },
+      {
+        "location_id": 21,
+        "zone": "Bensonhurst East",
+        "trips": 97,
+        "share_of_long_trips": 0.0009487666034155598
+      },
+      {
+        "location_id": 5,
+        "zone": "Arden Heights",
+        "trips": 96,
+        "share_of_long_trips": 0.0009389855044112757
+      },
+      {
+        "location_id": 47,
+        "zone": "Claremont/Bathgate",
+        "trips": 95,
+        "share_of_long_trips": 0.0009292044054069915
+      },
+      {
+        "location_id": 213,
+        "zone": "Soundview/Castle Hill",
+        "trips": 93,
+        "share_of_long_trips": 0.0009096422073984233
+      },
+      {
+        "location_id": 165,
+        "zone": "Midwood",
+        "trips": 92,
+        "share_of_long_trips": 0.0008998611083941392
+      },
+      {
+        "location_id": 41,
+        "zone": "Central Harlem",
+        "trips": 91,
+        "share_of_long_trips": 0.000890080009389855
+      },
+      {
+        "location_id": 221,
+        "zone": "Stapleton",
+        "trips": 91,
+        "share_of_long_trips": 0.000890080009389855
+      },
+      {
+        "location_id": 17,
+        "zone": "Bedford",
+        "trips": 88,
+        "share_of_long_trips": 0.0008607367123770027
+      },
+      {
+        "location_id": 115,
+        "zone": "Grymes Hill/Clifton",
+        "trips": 87,
+        "share_of_long_trips": 0.0008509556133727185
+      },
+      {
+        "location_id": 38,
+        "zone": "Cambria Heights",
+        "trips": 84,
+        "share_of_long_trips": 0.0008216123163598662
+      },
+      {
+        "location_id": 109,
+        "zone": "Great Kills",
+        "trips": 84,
+        "share_of_long_trips": 0.0008216123163598662
+      },
+      {
+        "location_id": 78,
+        "zone": "East Tremont",
+        "trips": 82,
+        "share_of_long_trips": 0.000802050118351298
+      },
+      {
+        "location_id": 216,
+        "zone": "South Ozone Park",
+        "trips": 82,
+        "share_of_long_trips": 0.000802050118351298
+      },
+      {
+        "location_id": 76,
+        "zone": "East New York",
+        "trips": 80,
+        "share_of_long_trips": 0.0007824879203427297
+      },
+      {
+        "location_id": 167,
+        "zone": "Morrisania/Melrose",
+        "trips": 79,
+        "share_of_long_trips": 0.0007727068213384456
+      },
+      {
+        "location_id": 185,
+        "zone": "Pelham Parkway",
+        "trips": 75,
+        "share_of_long_trips": 0.0007335824253213091
+      },
+      {
+        "location_id": 4,
+        "zone": "Alphabet City",
+        "trips": 74,
+        "share_of_long_trips": 0.000723801326317025
+      },
+      {
+        "location_id": 156,
+        "zone": "Mariners Harbor",
+        "trips": 74,
+        "share_of_long_trips": 0.000723801326317025
+      },
+      {
+        "location_id": 152,
+        "zone": "Manhattanville",
+        "trips": 73,
+        "share_of_long_trips": 0.0007140202273127409
+      },
+      {
+        "location_id": 203,
+        "zone": "Rosedale",
+        "trips": 73,
+        "share_of_long_trips": 0.0007140202273127409
+      },
+      {
+        "location_id": 145,
+        "zone": "Long Island City/Hunters Point",
+        "trips": 71,
+        "share_of_long_trips": 0.0006944580293041726
+      },
+      {
+        "location_id": 245,
+        "zone": "West Brighton",
+        "trips": 71,
+        "share_of_long_trips": 0.0006944580293041726
+      },
+      {
+        "location_id": 251,
+        "zone": "Westerleigh",
+        "trips": 70,
+        "share_of_long_trips": 0.0006846769302998885
+      },
+      {
+        "location_id": 74,
+        "zone": "East Harlem North",
+        "trips": 67,
+        "share_of_long_trips": 0.0006553336332870361
+      },
+      {
+        "location_id": 168,
+        "zone": "Mott Haven/Port Morris",
+        "trips": 66,
+        "share_of_long_trips": 0.000645552534282752
+      },
+      {
+        "location_id": 226,
+        "zone": "Sunnyside",
+        "trips": 66,
+        "share_of_long_trips": 0.000645552534282752
+      },
+      {
+        "location_id": 153,
+        "zone": "Marble Hill",
+        "trips": 65,
+        "share_of_long_trips": 0.0006357714352784679
+      },
+      {
+        "location_id": 224,
+        "zone": "Stuy Town/Peter Cooper Village",
+        "trips": 65,
+        "share_of_long_trips": 0.0006357714352784679
+      },
+      {
+        "location_id": 182,
+        "zone": "Parkchester",
+        "trips": 63,
+        "share_of_long_trips": 0.0006162092372698996
+      },
+      {
+        "location_id": 6,
+        "zone": "Arrochar/Fort Wadsworth",
+        "trips": 60,
+        "share_of_long_trips": 0.0005868659402570472
+      },
+      {
+        "location_id": 137,
+        "zone": "Kips Bay",
+        "trips": 60,
+        "share_of_long_trips": 0.0005868659402570472
+      },
+      {
+        "location_id": 242,
+        "zone": "Van Nest/Morris Park",
+        "trips": 60,
+        "share_of_long_trips": 0.0005868659402570472
+      },
+      {
+        "location_id": 46,
+        "zone": "City Island",
+        "trips": 59,
+        "share_of_long_trips": 0.0005770848412527631
+      },
+      {
+        "location_id": 93,
+        "zone": "Flushing Meadows-Corona Park",
+        "trips": 59,
+        "share_of_long_trips": 0.0005770848412527631
+      },
+      {
+        "location_id": 32,
+        "zone": "Bronxdale",
+        "trips": 58,
+        "share_of_long_trips": 0.0005673037422484791
+      },
+      {
+        "location_id": 214,
+        "zone": "South Beach/Dongan Hills",
+        "trips": 57,
+        "share_of_long_trips": 0.000557522643244195
+      },
+      {
+        "location_id": 219,
+        "zone": "Springfield Gardens South",
+        "trips": 57,
+        "share_of_long_trips": 0.000557522643244195
+      },
+      {
+        "location_id": 139,
+        "zone": "Laurelton",
+        "trips": 52,
+        "share_of_long_trips": 0.0005086171482227743
+      },
+      {
+        "location_id": 172,
+        "zone": "New Dorp/Midland Beach",
+        "trips": 52,
+        "share_of_long_trips": 0.0005086171482227743
+      },
+      {
+        "location_id": 10,
+        "zone": "Baisley Park",
+        "trips": 51,
+        "share_of_long_trips": 0.0004988360492184902
+      },
+      {
+        "location_id": 80,
+        "zone": "East Williamsburg",
+        "trips": 51,
+        "share_of_long_trips": 0.0004988360492184902
+      },
+      {
+        "location_id": 84,
+        "zone": "Eltingville/Annadale/Prince's Bay",
+        "trips": 51,
+        "share_of_long_trips": 0.0004988360492184902
+      },
+      {
+        "location_id": 248,
+        "zone": "West Farms/Bronx River",
+        "trips": 51,
+        "share_of_long_trips": 0.0004988360492184902
+      },
+      {
+        "location_id": 16,
+        "zone": "Bayside",
+        "trips": 50,
+        "share_of_long_trips": 0.0004890549502142061
+      },
+      {
+        "location_id": 3,
+        "zone": "Allerton/Pelham Gardens",
+        "trips": 49,
+        "share_of_long_trips": 0.00047927385120992194
+      },
+      {
+        "location_id": 62,
+        "zone": "Crown Heights South",
+        "trips": 49,
+        "share_of_long_trips": 0.00047927385120992194
+      },
+      {
+        "location_id": 212,
+        "zone": "Soundview/Bruckner",
+        "trips": 49,
+        "share_of_long_trips": 0.00047927385120992194
+      },
+      {
+        "location_id": 223,
+        "zone": "Steinway",
+        "trips": 49,
+        "share_of_long_trips": 0.00047927385120992194
+      },
+      {
+        "location_id": 112,
+        "zone": "Greenpoint",
+        "trips": 48,
+        "share_of_long_trips": 0.00046949275220563785
+      },
+      {
+        "location_id": 11,
+        "zone": "Bath Beach",
+        "trips": 45,
+        "share_of_long_trips": 0.00044014945519278546
+      },
+      {
+        "location_id": 72,
+        "zone": "East Flatbush/Remsen Village",
+        "trips": 43,
+        "share_of_long_trips": 0.0004205872571842172
+      },
+      {
+        "location_id": 126,
+        "zone": "Hunts Point",
+        "trips": 43,
+        "share_of_long_trips": 0.0004205872571842172
+      },
+      {
+        "location_id": 159,
+        "zone": "Melrose South",
+        "trips": 43,
+        "share_of_long_trips": 0.0004205872571842172
+      },
+      {
+        "location_id": 208,
+        "zone": "Schuylerville/Edgewater Park",
+        "trips": 42,
+        "share_of_long_trips": 0.0004108061581799331
+      },
+      {
+        "location_id": 250,
+        "zone": "Westchester Village/Unionport",
+        "trips": 42,
+        "share_of_long_trips": 0.0004108061581799331
+      },
+      {
+        "location_id": 7,
+        "zone": "Astoria",
+        "trips": 41,
+        "share_of_long_trips": 0.000401025059175649
+      },
+      {
+        "location_id": 204,
+        "zone": "Rossville/Woodrow",
+        "trips": 39,
+        "share_of_long_trips": 0.00038146286116708073
+      },
+      {
+        "location_id": 240,
+        "zone": "Van Cortlandt Park",
+        "trips": 39,
+        "share_of_long_trips": 0.00038146286116708073
+      },
+      {
+        "location_id": 27,
+        "zone": "Breezy Point/Fort Tilden/Riis Beach",
+        "trips": 38,
+        "share_of_long_trips": 0.0003716817621627966
+      },
+      {
+        "location_id": 130,
+        "zone": "Jamaica",
+        "trips": 38,
+        "share_of_long_trips": 0.0003716817621627966
+      },
+      {
+        "location_id": 37,
+        "zone": "Bushwick South",
+        "trips": 37,
+        "share_of_long_trips": 0.0003619006631585125
+      },
+      {
+        "location_id": 60,
+        "zone": "Crotona Park East",
+        "trips": 37,
+        "share_of_long_trips": 0.0003619006631585125
+      },
+      {
+        "location_id": 101,
+        "zone": "Glen Oaks",
+        "trips": 37,
+        "share_of_long_trips": 0.0003619006631585125
+      },
+      {
+        "location_id": 176,
+        "zone": "Oakwood",
+        "trips": 37,
+        "share_of_long_trips": 0.0003619006631585125
+      },
+      {
+        "location_id": 129,
+        "zone": "Jackson Heights",
+        "trips": 36,
+        "share_of_long_trips": 0.00035211956415422835
+      },
+      {
+        "location_id": 205,
+        "zone": "Saint Albans",
+        "trips": 36,
+        "share_of_long_trips": 0.00035211956415422835
+      },
+      {
+        "location_id": 120,
+        "zone": "Highbridge Park",
+        "trips": 35,
+        "share_of_long_trips": 0.00034233846514994425
+      },
+      {
+        "location_id": 124,
+        "zone": "Howard Beach",
+        "trips": 33,
+        "share_of_long_trips": 0.000322776267141376
+      },
+      {
+        "location_id": 64,
+        "zone": "Douglaston",
+        "trips": 32,
+        "share_of_long_trips": 0.00031299516813709186
+      },
+      {
+        "location_id": 187,
+        "zone": "Port Richmond",
+        "trips": 32,
+        "share_of_long_trips": 0.00031299516813709186
+      },
+      {
+        "location_id": 191,
+        "zone": "Queens Village",
+        "trips": 31,
+        "share_of_long_trips": 0.00030321406913280777
+      },
+      {
+        "location_id": 128,
+        "zone": "Inwood Hill Park",
+        "trips": 30,
+        "share_of_long_trips": 0.0002934329701285236
+      },
+      {
+        "location_id": 217,
+        "zone": "South Williamsburg",
+        "trips": 30,
+        "share_of_long_trips": 0.0002934329701285236
+      },
+      {
+        "location_id": 222,
+        "zone": "Starrett City",
+        "trips": 30,
+        "share_of_long_trips": 0.0002934329701285236
+      },
+      {
+        "location_id": 178,
+        "zone": "Ocean Parkway South",
+        "trips": 29,
+        "share_of_long_trips": 0.00028365187112423953
+      },
+      {
+        "location_id": 179,
+        "zone": "Old Astoria",
+        "trips": 27,
+        "share_of_long_trips": 0.0002640896731156713
+      },
+      {
+        "location_id": 190,
+        "zone": "Prospect Park",
+        "trips": 27,
+        "share_of_long_trips": 0.0002640896731156713
+      },
+      {
+        "location_id": 197,
+        "zone": "Richmond Hill",
+        "trips": 27,
+        "share_of_long_trips": 0.0002640896731156713
+      },
+      {
+        "location_id": 35,
+        "zone": "Brownsville",
+        "trips": 26,
+        "share_of_long_trips": 0.00025430857411138714
+      },
+      {
+        "location_id": 71,
+        "zone": "East Flatbush/Farragut",
+        "trips": 25,
+        "share_of_long_trips": 0.00024452747510710304
+      },
+      {
+        "location_id": 134,
+        "zone": "Kew Gardens",
+        "trips": 25,
+        "share_of_long_trips": 0.00024452747510710304
+      },
+      {
+        "location_id": 147,
+        "zone": "Longwood",
+        "trips": 25,
+        "share_of_long_trips": 0.00024452747510710304
+      },
+      {
+        "location_id": 193,
+        "zone": "Queensbridge/Ravenswood",
+        "trips": 25,
+        "share_of_long_trips": 0.00024452747510710304
+      },
+      {
+        "location_id": 12,
+        "zone": "Battery Park",
+        "trips": 24,
+        "share_of_long_trips": 0.00023474637610281892
+      },
+      {
+        "location_id": 218,
+        "zone": "Springfield Gardens North",
+        "trips": 24,
+        "share_of_long_trips": 0.00023474637610281892
+      },
+      {
+        "location_id": 15,
+        "zone": "Bay Terrace/Fort Totten",
+        "trips": 23,
+        "share_of_long_trips": 0.0002249652770985348
+      },
+      {
+        "location_id": 85,
+        "zone": "Erasmus",
+        "trips": 23,
+        "share_of_long_trips": 0.0002249652770985348
+      },
+      {
+        "location_id": 225,
+        "zone": "Stuyvesant Heights",
+        "trips": 23,
+        "share_of_long_trips": 0.0002249652770985348
+      },
+      {
+        "location_id": 252,
+        "zone": "Whitestone",
+        "trips": 23,
+        "share_of_long_trips": 0.0002249652770985348
+      },
+      {
+        "location_id": 28,
+        "zone": "Briarwood/Jamaica Hills",
+        "trips": 22,
+        "share_of_long_trips": 0.00021518417809425068
+      },
+      {
+        "location_id": 146,
+        "zone": "Long Island City/Queens Plaza",
+        "trips": 22,
+        "share_of_long_trips": 0.00021518417809425068
+      },
+      {
+        "location_id": 215,
+        "zone": "South Jamaica",
+        "trips": 22,
+        "share_of_long_trips": 0.00021518417809425068
+      },
+      {
+        "location_id": 82,
+        "zone": "Elmhurst",
+        "trips": 21,
+        "share_of_long_trips": 0.00020540307908996656
+      },
+      {
+        "location_id": 157,
+        "zone": "Maspeth",
+        "trips": 21,
+        "share_of_long_trips": 0.00020540307908996656
+      },
+      {
+        "location_id": 194,
+        "zone": "Randalls Island",
+        "trips": 21,
+        "share_of_long_trips": 0.00020540307908996656
+      },
+      {
+        "location_id": 19,
+        "zone": "Bellerose",
+        "trips": 20,
+        "share_of_long_trips": 0.00019562198008568241
+      },
+      {
+        "location_id": 95,
+        "zone": "Forest Hills",
+        "trips": 18,
+        "share_of_long_trips": 0.00017605978207711417
+      },
+      {
+        "location_id": 31,
+        "zone": "Bronx Park",
+        "trips": 17,
+        "share_of_long_trips": 0.00016627868307283005
+      },
+      {
+        "location_id": 183,
+        "zone": "Pelham Bay",
+        "trips": 17,
+        "share_of_long_trips": 0.00016627868307283005
+      },
+      {
+        "location_id": 58,
+        "zone": "Country Club",
+        "trips": 16,
+        "share_of_long_trips": 0.00015649758406854593
+      },
+      {
+        "location_id": 154,
+        "zone": "Marine Park/Floyd Bennett Field",
+        "trips": 16,
+        "share_of_long_trips": 0.00015649758406854593
+      },
+      {
+        "location_id": 92,
+        "zone": "Flushing",
+        "trips": 15,
+        "share_of_long_trips": 0.0001467164850642618
+      },
+      {
+        "location_id": 131,
+        "zone": "Jamaica Estates",
+        "trips": 15,
+        "share_of_long_trips": 0.0001467164850642618
+      },
+      {
+        "location_id": 175,
+        "zone": "Oakland Gardens",
+        "trips": 15,
+        "share_of_long_trips": 0.0001467164850642618
+      },
+      {
+        "location_id": 260,
+        "zone": "Woodside",
+        "trips": 15,
+        "share_of_long_trips": 0.0001467164850642618
+      },
+      {
+        "location_id": 36,
+        "zone": "Bushwick North",
+        "trips": 14,
+        "share_of_long_trips": 0.0001369353860599777
+      },
+      {
+        "location_id": 70,
+        "zone": "East Elmhurst",
+        "trips": 14,
+        "share_of_long_trips": 0.0001369353860599777
+      },
+      {
+        "location_id": 77,
+        "zone": "East New York/Pennsylvania Avenue",
+        "trips": 14,
+        "share_of_long_trips": 0.0001369353860599777
+      },
+      {
+        "location_id": 202,
+        "zone": "Roosevelt Island",
+        "trips": 12,
+        "share_of_long_trips": 0.00011737318805140946
+      },
+      {
+        "location_id": 63,
+        "zone": "Cypress Hills",
+        "trips": 11,
+        "share_of_long_trips": 0.00010759208904712534
+      },
+      {
+        "location_id": 177,
+        "zone": "Ocean Hill",
+        "trips": 11,
+        "share_of_long_trips": 0.00010759208904712534
+      },
+      {
+        "location_id": 111,
+        "zone": "Green-Wood Cemetery",
+        "trips": 10,
+        "share_of_long_trips": 9.781099004284121e-05
+      },
+      {
+        "location_id": 57,
+        "zone": "Corona",
+        "trips": 9,
+        "share_of_long_trips": 8.802989103855709e-05
+      },
+      {
+        "location_id": 122,
+        "zone": "Hollis",
+        "trips": 9,
+        "share_of_long_trips": 8.802989103855709e-05
+      },
+      {
+        "location_id": 171,
+        "zone": "Murray Hill-Queens",
+        "trips": 9,
+        "share_of_long_trips": 8.802989103855709e-05
+      },
+      {
+        "location_id": 184,
+        "zone": "Pelham Bay Park",
+        "trips": 9,
+        "share_of_long_trips": 8.802989103855709e-05
+      },
+      {
+        "location_id": 9,
+        "zone": "Auburndale",
+        "trips": 8,
+        "share_of_long_trips": 7.824879203427297e-05
+      },
+      {
+        "location_id": 53,
+        "zone": "College Point",
+        "trips": 8,
+        "share_of_long_trips": 7.824879203427297e-05
+      },
+      {
+        "location_id": 98,
+        "zone": "Fresh Meadows",
+        "trips": 8,
+        "share_of_long_trips": 7.824879203427297e-05
+      },
+      {
+        "location_id": 121,
+        "zone": "Hillcrest/Pomonok",
+        "trips": 8,
+        "share_of_long_trips": 7.824879203427297e-05
+      },
+      {
+        "location_id": 196,
+        "zone": "Rego Park",
+        "trips": 8,
+        "share_of_long_trips": 7.824879203427297e-05
+      },
+      {
+        "location_id": 73,
+        "zone": "East Flushing",
+        "trips": 7,
+        "share_of_long_trips": 6.846769302998885e-05
+      },
+      {
+        "location_id": 173,
+        "zone": "North Corona",
+        "trips": 7,
+        "share_of_long_trips": 6.846769302998885e-05
+      },
+      {
+        "location_id": 180,
+        "zone": "Ozone Park",
+        "trips": 7,
+        "share_of_long_trips": 6.846769302998885e-05
+      },
+      {
+        "location_id": 198,
+        "zone": "Ridgewood",
+        "trips": 7,
+        "share_of_long_trips": 6.846769302998885e-05
+      },
+      {
+        "location_id": 30,
+        "zone": "Broad Channel",
+        "trips": 6,
+        "share_of_long_trips": 5.868659402570473e-05
+      },
+      {
+        "location_id": 135,
+        "zone": "Kew Gardens Hills",
+        "trips": 6,
+        "share_of_long_trips": 5.868659402570473e-05
+      },
+      {
+        "location_id": 160,
+        "zone": "Middle Village",
+        "trips": 6,
+        "share_of_long_trips": 5.868659402570473e-05
+      },
+      {
+        "location_id": 34,
+        "zone": "Brooklyn Navy Yard",
+        "trips": 5,
+        "share_of_long_trips": 4.8905495021420604e-05
+      },
+      {
+        "location_id": 56,
+        "zone": "Corona",
+        "trips": 5,
+        "share_of_long_trips": 4.8905495021420604e-05
+      },
+      {
+        "location_id": 258,
+        "zone": "Woodhaven",
+        "trips": 4,
+        "share_of_long_trips": 3.912439601713648e-05
+      },
+      {
+        "location_id": 8,
+        "zone": "Astoria Park",
+        "trips": 3,
+        "share_of_long_trips": 2.9343297012852366e-05
+      },
+      {
+        "location_id": 99,
+        "zone": "Freshkills Park",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 192,
+        "zone": "Queensboro Hill",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 207,
+        "zone": "Saint Michaels Cemetery/Woodside",
+        "trips": 2,
+        "share_of_long_trips": 1.956219800856824e-05
+      },
+      {
+        "location_id": 83,
+        "zone": "Elmhurst/Maspeth",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 102,
+        "zone": "Glendale",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 105,
+        "zone": "Governor's Island/Ellis Island/Liberty Island",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      },
+      {
+        "location_id": 253,
+        "zone": "Willets Point",
+        "trips": 1,
+        "share_of_long_trips": 9.78109900428412e-06
+      }
+    ]
+  },
+  "task_b": {
+    "valid_trips": 11441977,
+    "hourly": [
+      {
+        "hour": 0,
+        "trips": 295175,
+        "fare": "14.57",
+        "tip": "2.74"
+      },
+      {
+        "hour": 1,
+        "trips": 196965,
+        "fare": "13.69",
+        "tip": "2.58"
+      },
+      {
+        "hour": 2,
+        "trips": 131709,
+        "fare": "12.93",
+        "tip": "2.44"
+      },
+      {
+        "hour": 3,
+        "trips": 88590,
+        "fare": "13.56",
+        "tip": "2.43"
+      },
+      {
+        "hour": 4,
+        "trips": 58688,
+        "fare": "16.96",
+        "tip": "2.77"
+      },
+      {
+        "hour": 5,
+        "trips": 65767,
+        "fare": "19.88",
+        "tip": "3.21"
+      },
+      {
+        "hour": 6,
+        "trips": 172996,
+        "fare": "16.23",
+        "tip": "2.74"
+      },
+      {
+        "hour": 7,
+        "trips": 340663,
+        "fare": "13.92",
+        "tip": "2.51"
+      },
+      {
+        "hour": 8,
+        "trips": 455024,
+        "fare": "13.33",
+        "tip": "2.48"
+      },
+      {
+        "hour": 9,
+        "trips": 499144,
+        "fare": "12.93",
+        "tip": "2.39"
+      },
+      {
+        "hour": 10,
+        "trips": 546278,
+        "fare": "12.93",
+        "tip": "2.34"
+      },
+      {
+        "hour": 11,
+        "trips": 589938,
+        "fare": "13.59",
+        "tip": "2.35"
+      },
+      {
+        "hour": 12,
+        "trips": 644321,
+        "fare": "13.11",
+        "tip": "2.37"
+      },
+      {
+        "hour": 13,
+        "trips": 662805,
+        "fare": "13.49",
+        "tip": "2.43"
+      },
+      {
+        "hour": 14,
+        "trips": 719530,
+        "fare": "14.02",
+        "tip": "2.53"
+      },
+      {
+        "hour": 15,
+        "trips": 750753,
+        "fare": "14.25",
+        "tip": "2.58"
+      },
+      {
+        "hour": 16,
+        "trips": 741812,
+        "fare": "14.16",
+        "tip": "2.68"
+      },
+      {
+        "hour": 17,
+        "trips": 796147,
+        "fare": "13.46",
+        "tip": "2.64"
+      },
+      {
+        "hour": 18,
+        "trips": 829837,
+        "fare": "12.62",
+        "tip": "2.54"
+      },
+      {
+        "hour": 19,
+        "trips": 724966,
+        "fare": "12.58",
+        "tip": "2.55"
+      },
+      {
+        "hour": 20,
+        "trips": 608304,
+        "fare": "13.04",
+        "tip": "2.61"
+      },
+      {
+        "hour": 21,
+        "trips": 570913,
+        "fare": "13.21",
+        "tip": "2.67"
+      },
+      {
+        "hour": 22,
+        "trips": 532042,
+        "fare": "13.83",
+        "tip": "2.75"
+      },
+      {
+        "hour": 23,
+        "trips": 419610,
+        "fare": "14.41",
+        "tip": "2.77"
+      }
+    ]
+  },
+  "task_c": {
+    "total_recorded_amount_usd": "229534482.83",
+    "boroughs": [
+      {
+        "borough": "Manhattan",
+        "trips": 10329618,
+        "revenue": "177221197.89",
+        "revenue_share": "0.7720896472938893457675428610",
+        "recorded_amount_per_trip": "17.15660713590763956614852553"
+      },
+      {
+        "borough": "Queens",
+        "trips": 882457,
+        "revenue": "45048364.33",
+        "revenue_share": "0.1962596807877627072439466981",
+        "recorded_amount_per_trip": "51.04879255306490854511891231"
+      },
+      {
+        "borough": "Unknown",
+        "trips": 114132,
+        "revenue": "3156059.81",
+        "revenue_share": "0.01374982865793402759379201726",
+        "recorded_amount_per_trip": "27.65271624084393509269968107"
+      },
+      {
+        "borough": "Brooklyn",
+        "trips": 71591,
+        "revenue": "1937459.39",
+        "revenue_share": "0.008440820595286937785285966917",
+        "recorded_amount_per_trip": "27.06289044712324174826444665"
+      },
+      {
+        "borough": "N/A",
+        "trips": 26112,
+        "revenue": "1432093.67",
+        "revenue_share": "0.006239122123801549944224561198",
+        "recorded_amount_per_trip": "54.84427351409313725490196078"
+      },
+      {
+        "borough": "Bronx",
+        "trips": 15391,
+        "revenue": "504216.30",
+        "revenue_share": "0.002196690857876188676360893779",
+        "recorded_amount_per_trip": "32.76046390747839646546683127"
+      },
+      {
+        "borough": "EWR",
+        "trips": 1920,
+        "revenue": "183278.19",
+        "revenue_share": "0.0007984778049045520835044809115",
+        "recorded_amount_per_trip": "95.457390625"
+      },
+      {
+        "borough": "Staten Island",
+        "trips": 756,
+        "revenue": "51813.25",
+        "revenue_share": "0.0002257318785446909053425208181",
+        "recorded_amount_per_trip": "68.53604497354497354497354497"
+      }
+    ]
+  },
+  "task_d": [
+    {
+      "pickup": 237,
+      "dropoff": 236,
+      "trips": 79373,
+      "pickup_zone": "Upper East Side South",
+      "dropoff_zone": "Upper East Side North"
+    },
+    {
+      "pickup": 236,
+      "dropoff": 237,
+      "trips": 67579,
+      "pickup_zone": "Upper East Side North",
+      "dropoff_zone": "Upper East Side South"
+    },
+    {
+      "pickup": 264,
+      "dropoff": 264,
+      "trips": 58185,
+      "pickup_zone": "Unknown zone (264)",
+      "dropoff_zone": "Unknown zone (264)"
+    },
+    {
+      "pickup": 236,
+      "dropoff": 236,
+      "trips": 54790,
+      "pickup_zone": "Upper East Side North",
+      "dropoff_zone": "Upper East Side North"
+    },
+    {
+      "pickup": 237,
+      "dropoff": 237,
+      "trips": 52409,
+      "pickup_zone": "Upper East Side South",
+      "dropoff_zone": "Upper East Side South"
+    },
+    {
+      "pickup": 237,
+      "dropoff": 161,
+      "trips": 31736,
+      "pickup_zone": "Upper East Side South",
+      "dropoff_zone": "Midtown Center"
+    },
+    {
+      "pickup": 239,
+      "dropoff": 238,
+      "trips": 30722,
+      "pickup_zone": "Upper West Side South",
+      "dropoff_zone": "Upper West Side North"
+    },
+    {
+      "pickup": 142,
+      "dropoff": 239,
+      "trips": 30000,
+      "pickup_zone": "Lincoln Square East",
+      "dropoff_zone": "Upper West Side South"
+    },
+    {
+      "pickup": 161,
+      "dropoff": 237,
+      "trips": 29979,
+      "pickup_zone": "Midtown Center",
+      "dropoff_zone": "Upper East Side South"
+    },
+    {
+      "pickup": 239,
+      "dropoff": 142,
+      "trips": 29946,
+      "pickup_zone": "Upper West Side South",
+      "dropoff_zone": "Lincoln Square East"
+    }
+  ],
+  "lookup_coverage": {
+    "unmatched_task_a_pickup_trips": 0,
+    "unmatched_task_a_dropoff_trips": 0,
+    "unmatched_task_d_ids": []
+  },
+  "sources": [
+    {
+      "path": "results/reference/a_1gb/part-m-00000",
+      "sha256": "910795542b8850419c16f4252050c727391bf745eed0922f929a8463efcb44f6"
+    },
+    {
+      "path": "results/reference/a_1gb/part-m-00001",
+      "sha256": "70cc7a4bfb77639b28e9e6d169e812f41551d29d71ea578d991b27e0dd8b75eb"
+    },
+    {
+      "path": "results/reference/a_1gb/part-m-00002",
+      "sha256": "47ae9619b795c33f43f71895dd52154b335fe834b55b73d38f574edc09de6acd"
+    },
+    {
+      "path": "results/reference/a_1gb/part-m-00003",
+      "sha256": "7a59359600677a67ca84454cedf8670fb34499b7db363bf866bbccd9a7b89b33"
+    },
+    {
+      "path": "results/reference/a_1gb/part-m-00004",
+      "sha256": "282c70017a3f4de4449ae6a2713360eadeb0cb45b1e13b5a98d88b0ee19dc9c5"
+    },
+    {
+      "path": "results/reference/a_1gb/part-m-00005",
+      "sha256": "8a30e28033d0a2008a820b4969ee4aafb0888dd87cec27e36c5a5b3b44ca0633"
+    },
+    {
+      "path": "results/reference/a_1gb/part-m-00006",
+      "sha256": "93b9147f5b017a62ebaef49708bc2974d4519d225232718921515181a6583e96"
+    },
+    {
+      "path": "results/reference/a_1gb/part-m-00007",
+      "sha256": "28f681ade92933480ba4e14f462e3a1664b08e2186f60783476fe273042adc5b"
+    },
+    {
+      "path": "results/reference/b_1gb/part-r-00000",
+      "sha256": "b2c44cae0f0461f2ce6e623131256fca588183f233b25c295de568c11fb1eb12"
+    },
+    {
+      "path": "results/reference/c_1gb/part-r-00000",
+      "sha256": "dc701ef0634e417c43528286e3f180d4aeff93933e0daa3fd3154d01648652bf"
+    },
+    {
+      "path": "results/reference/d_1gb/part-r-00000",
+      "sha256": "91b97258b1931389a3c31025fef41d8b1f4e6882608ae773968e1cdd6da8ad0a"
+    },
+    {
+      "path": "data/zones/taxi_zones.csv",
+      "sha256": "450d7b97813387e1a056b6eac0051f03b469e10e9ccc24f515129ee298ce9477"
+    }
+  ]
+}
