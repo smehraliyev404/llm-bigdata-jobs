@@ -8,20 +8,31 @@ We compare **MapReduce**, **Spark RDD** and **Spark DataFrame** on 4 tasks (filt
 - **RQ2 Developer effort:** lines of code and time spent
 - **RQ3 LLM code:** do LLM-generated versions of the same jobs run, give correct output, and how fast are they?
 
-Full plan: [INFT4836_project_plan.md](INFT4836_project_plan.md)
+## Results in short
+
+All numbers are medians of 3 timed runs on 3 workers (`results/runtimes.csv`).
+
+- **RQ1 Performance:** at 10 GB Spark DataFrame is the fastest on all 4 tasks. At 1 GB MapReduce wins tasks a–c, because Spark's start-up time dominates short jobs. Going from 1 to 3 workers gives a 1.3–2.4× speed-up, not 3×. Rewriting the DataFrame jobs without Python UDFs made them 1.5–3.2× faster.
+- **RQ2 Developer effort:** the LLM versions are longer than ours for MapReduce and RDD, shorter for DataFrame (`effort/rq2_table.csv`). Time spent on the hand-written jobs: MapReduce 315 min, RDD 295 min, DataFrame 265 min (`effort/time-log.csv`).
+- **RQ3 LLM code:** all 12 LLM-generated jobs ran and gave output identical to ours on the first try (`results/correctness.csv`). At 10 GB they were faster than ours for MapReduce and RDD on tasks b–d, and slower on every DataFrame task.
 
 ## Folders
 
 | Folder | What is in it |
 |---|---|
-| `cluster/` | Docker cluster (Hadoop 3.4.3 + Spark 3.5.10, Java 11) and the run/benchmark scripts. See [cluster/README.md](cluster/README.md) |
+| `cluster/` | Docker cluster (Hadoop 3.4.3 + Spark 3.5.10, Java 11) and the run/benchmark scripts. See [cluster/README.md](cluster/README.md). `cluster/plans/` = the lists of benchmark runs |
+| `data-prep/` | Script that builds the 1/5/10 GB CSV sets from the NYC taxi data. See [data-prep/DATA.md](data-prep/DATA.md) |
+| `data/` | Dataset files (not in git). See [data/README.md](data/README.md) |
 | `jobs/mr/src/` | Our MapReduce jobs (Java source). Built into `jobs/mr/tasks.jar` by `cluster/scripts/build-mr.sh` |
 | `jobs/rdd/` | Our Spark RDD jobs: `task_a.py` ... `task_d.py` |
-| `jobs/df/` | Our Spark DataFrame jobs: `task_a.py` ... `task_d.py` |
-| `jobs/llm/` | LLM-generated jobs. **Not in git until the code freeze** (Tue 8 Dec evening) |
-| `data/` | Dataset files (not in git). See [data/README.md](data/README.md) |
-| `results/` | `runtimes.csv` from the benchmarks (logs are not in git) |
-| `effort/` | Time log for RQ2. See [effort/README.md](effort/README.md) |
+| `jobs/df/` | Our Spark DataFrame jobs (final version, built-in functions only) |
+| `jobs/df_udf/` | First version of our DataFrame jobs, with Python UDFs (kept for the comparison) |
+| `jobs/llm/` | LLM-generated versions of all 12 jobs (`mr/`, `rdd/`, `df/`) |
+| `llm/` | The prompts (`prompts/`) and the generation log (`llm_log.csv`) |
+| `results/` | `runtimes.csv` (every run), `correctness.csv`, reference outputs, Hadoop/Spark UI screenshots, insight charts (`insights/`). Logs are not in git |
+| `effort/` | Time log and lines-of-code analysis for RQ2. See [effort/README.md](effort/README.md) |
+| `analysis/` | Business insights script and charts. See [analysis/README.md](analysis/README.md) |
+| `report/` | Report sections (experimental setup, business insights) and architecture diagrams |
 
 ## Rules for our own (hand-written) code
 
@@ -46,10 +57,8 @@ cd cluster
 
 | Member | Role |
 |---|---|
-| Member 1 | Cluster & benchmarks |
-| Member 2 | Data & LLM code (RQ3) |
-| Member 3 | MapReduce + developer effort (RQ2) |
-| Member 4 | Spark RDD + business insights |
-| Member 5 | Spark DataFrame + RQ1 + report |
-
-Members: Jamil Akbarov, Elnama Mammadova, Said Mehraliyev, Zahra Shahbazli, Zhala Tanriverdi.
+| Said Mehraliyev | Cluster & benchmarks |
+| Zahra Shahbazli | Data & LLM code (RQ3) |
+| Jamil Akbarov | MapReduce + developer effort (RQ2) |
+| Zhala Tanriverdi | Spark RDD + business insights |
+| Elnama Mammadova | Spark DataFrame + RQ1 + report |

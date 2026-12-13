@@ -39,7 +39,7 @@ Without limits, every container could use the whole workstation, and the data wo
 | Spark executors | dynamic allocation: Spark asks YARN for executors while it has waiting tasks, like MapReduce does |
 | Spark deploy mode | client (the driver runs in the client container) |
 | HDFS replication | 1 for every run |
-| HDFS block size | default (128 MB) |
+| HDFS block size | default, 128 MB (`dfs.blocksize` = 134217728 in [hdfs-default.xml](https://hadoop.apache.org/docs/r3.4.1/hadoop-project-dist/hadoop-hdfs/hdfs-default.xml)) |
 
 So one worker runs at most 4 tasks at the same time, and 3 workers run at most 12. A MapReduce task and a Spark executor get the same memory and CPU, which keeps the comparison fair. The Spark jars are uploaded to HDFS once (`spark.yarn.archive`), so each Spark job does not upload about 250 MB before it starts.
 
@@ -73,7 +73,7 @@ The measured time therefore includes start-up costs: the JVM, the YARN applicati
 
 In total we have **344 benchmark runs** (258 timed runs + 86 warm-ups), not counting the short test runs. Every run finished with exit code 0.
 
-The DataFrame results in RQ1 come from the final version of the hand-written DataFrame jobs (`jobs/df/`). The first version used Python UDFs and was about 3 times slower. We kept it in `jobs/df_udf/` and report it separately, because it shows how much UDFs cost.
+The DataFrame results in RQ1 come from the final version of the hand-written DataFrame jobs (`jobs/df/`). The first version used Python UDFs and was 1.5–3.2 times slower (at 5 GB: 2.0–3.2 times). We kept it in `jobs/df_udf/` and report it separately, because it shows how much UDFs cost.
 
 ## Correctness check
 
@@ -117,13 +117,14 @@ DataFrame gains the least. It is already fast on one worker, so the fixed start-
 2. **Small scaling test.** We planned to compare 1 and 3 workers on all tasks at 10 GB. Because of time we ran it at 5 GB for tasks b and c only, so it shows a trend, not a full scaling study.
 3. **No YARN scheduler test.**
    - Every job ran alone on the cluster with the default YARN scheduler.
-   - We did not test several jobs running at the same time, or different scheduler settings (FIFO, Capacity, Fair). Results under shared load could be different.
+   - The default is the Capacity Scheduler (`yarn.resourcemanager.scheduler.class` in [yarn-default.xml](https://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-common/yarn-default.xml)).
+   - We did not test several jobs running at the same time, or other scheduler settings such as the [Fair Scheduler](https://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/FairScheduler.html). Results under shared load could be different.
 4. **The LLM code was generated once per job.**
    - LLMs give different code each time they are asked. Our plan was to generate every job 3 times and report a pass rate. Because we started late, each of the 12 jobs was generated only once, with one model.
    - All 12 passed on the first try (attempt 0, no fix attempts needed). With one sample per job, we cannot say how often the same prompt gives correct code; a second generation might fail. The result also only holds for the model and the prompts we used.
 5. **Data sizes are small compared with the cluster memory.** The largest set (10 GB) fits in the total memory of 3 workers (36 GB). We did not test data that is bigger than memory, where spilling to disk matters more. The optional 20–30 GB size was dropped.
 6. **Language difference.**
-   - The MapReduce jobs are in Java, while the Spark jobs are in Python. In PySpark RDD jobs, each row is passed between the JVM and Python worker processes, which adds cost. DataFrame jobs without UDFs mostly run inside the JVM.
+   - The MapReduce jobs are in Java, while the Spark jobs are in Python. Spark itself runs in the JVM. Our Python functions in RDD jobs (and in Python UDFs) run in separate Python worker processes, which have to exchange data with the JVM ([PySpark debugging guide](https://spark.apache.org/docs/latest/api/python/development/debugging.html)). DataFrame jobs without UDFs, like our final DataFrame version, mostly avoid this, because the DataFrame operations run inside Spark.
    - Part of the RDD vs DataFrame vs MapReduce difference therefore comes from the language, not only from the framework.
 7. **Only 3 timed runs per job.** At 5 and 10 GB the timed runs of one job differ by 3% on average (at most 10%). At 1 GB they differ by up to 25%, because the jobs are short (20–60 s) and small delays matter more. We report the median to reduce this effect.
 8. **One dataset and one machine.** All results are for one dataset (NYC Yellow Taxi trips), four tasks and one hardware setup.

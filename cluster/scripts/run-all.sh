@@ -2,7 +2,7 @@
 # Run a whole list of benchmarks (e.g. overnight). Each line of the plan file = the arguments of bench.sh.
 # A failed job is skipped, the rest still run. Summary at the end.
 #   ./scripts/run-all.sh plans/smoke.txt
-#   nohup ./scripts/run-all.sh plans/night1.txt > ../results/night1.out 2>&1 &     (keeps running after logout)
+#   nohup ./scripts/run-all.sh plans/night.txt > ../results/night.out 2>&1 &     (keeps running after logout)
 set -uo pipefail
 cd "$(dirname "$0")/.."
 PLAN=${1:?usage: ./scripts/run-all.sh plans/<file>.txt}
