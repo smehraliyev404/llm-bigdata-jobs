@@ -85,7 +85,7 @@ Many jobs (for example overnight): write one `bench.sh` argument line per job in
 
 ```bash
 ./scripts/run-all.sh plans/smoke.txt                                       # small test plan
-nohup ./scripts/run-all.sh plans/night1.txt > ../results/night1.out 2>&1 &   # keeps running after you log out
+nohup ./scripts/run-all.sh plans/night.txt > ../results/night.out 2>&1 &   # keeps running after you log out
 ```
 
 A failed job is skipped, and the summary at the end lists it. Plan lines cannot have spaces inside one argument.

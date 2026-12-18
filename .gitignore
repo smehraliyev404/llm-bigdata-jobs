@@ -1,6 +1,8 @@
 # Big files: never in git
 data/*
 !data/README.md
+!data/zones/
+!data/sample/
 cluster/downloads/
 results/logs/
 *.zip

@@ -22,17 +22,21 @@ All numbers are medians of 3 timed runs on 3 workers (`results/runtimes.csv`).
 |---|---|
 | `cluster/` | Docker cluster (Hadoop 3.4.3 + Spark 3.5.10, Java 11) and the run/benchmark scripts. See [cluster/README.md](cluster/README.md). `cluster/plans/` = the lists of benchmark runs |
 | `data-prep/` | Script that builds the 1/5/10 GB CSV sets from the NYC taxi data. See [data-prep/DATA.md](data-prep/DATA.md) |
-| `data/` | Dataset files (not in git). See [data/README.md](data/README.md) |
+| `data/` | Zone lookup and a 1,000-row sample. The full data is not in git; see [data/README.md](data/README.md) |
 | `jobs/mr/src/` | Our MapReduce jobs (Java source). Built into `jobs/mr/tasks.jar` by `cluster/scripts/build-mr.sh` |
 | `jobs/rdd/` | Our Spark RDD jobs: `task_a.py` ... `task_d.py` |
 | `jobs/df/` | Our Spark DataFrame jobs (final version, built-in functions only) |
 | `jobs/df_udf/` | First version of our DataFrame jobs, with Python UDFs (kept for the comparison) |
 | `jobs/llm/` | LLM-generated versions of all 12 jobs (`mr/`, `rdd/`, `df/`) |
 | `llm/` | The prompts (`prompts/`) and the generation log (`llm_log.csv`) |
-| `results/` | `runtimes.csv` (every run), `correctness.csv`, reference outputs, Hadoop/Spark UI screenshots, insight charts (`insights/`). Logs are not in git |
+| `results/` | Benchmark runtimes (`runtimes.csv`), correctness checks, reference outputs, UI screenshots, insight charts. See [results/README.md](results/README.md) |
 | `effort/` | Time log and lines-of-code analysis for RQ2. See [effort/README.md](effort/README.md) |
 | `analysis/` | Business insights script and charts. See [analysis/README.md](analysis/README.md) |
 | `report/` | Report sections (experimental setup, business insights) and architecture diagrams |
+
+## Dataset
+
+NYC TLC Yellow Taxi trip records, January 2022 onwards ([source](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)), as plain CSV with 19 columns. We used three nested sizes: 1 GB (about 11.4 M trips), 5 GB (57.4 M) and 10 GB (115.6 M). The full data is too big for git: `data-prep/prepare_data.py` rebuilds it, and `data-prep/MANIFEST.csv` lists every part so the rebuild can be checked. `data/` has the zone lookup and a 1,000-row sample to try the jobs. See [data/README.md](data/README.md).
 
 ## Rules for our own (hand-written) code
 
