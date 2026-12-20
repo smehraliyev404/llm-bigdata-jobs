@@ -45,10 +45,11 @@ Tested on a MacBook (Apple Silicon, Docker Desktop) on 5 Dec 2026: start + smoke
 
 ## 3. Load data
 
-Put the files in `project/data/` (for example `project/data/trips_5gb/`), then:
+Put the files in `data/` (for example `data/trips_5gb/`), then:
 
 ```bash
 ./scripts/load-data.sh trips_5gb /data/5gb
+./scripts/load-data.sh zones /data/lookup      # zone lookup, needed by task c
 ```
 
 It copies the files into HDFS and shows how much each worker holds.
@@ -56,7 +57,7 @@ It copies the files into HDFS and shows how much each worker holds.
 
 ## 4. Build the MapReduce jobs
 
-MapReduce code goes into `project/jobs/mr/src/` as `.java` files. Compile it inside the client container (Java 11 + Hadoop 3.4.3 are already there):
+MapReduce code goes into `jobs/mr/src/` as `.java` files. Compile it inside the client container (Java 11 + Hadoop 3.4.3 are already there):
 
 ```bash
 ./scripts/build-mr.sh            # jobs/mr/src     -> jobs/mr/tasks.jar
@@ -75,8 +76,8 @@ One job: 1 warm-up run (not counted) + 3 timed runs. The output folder is delete
 ./scripts/bench.sh a mr hand 5gb /out/a_mr_hand  hadoop jar /jobs/mr/tasks.jar TaskA /data/5gb /out/a_mr_hand
 ```
 
-- `IMPL` is `mr`, `rdd` or `df`; `AUTHOR` is `hand` or `llm`. The number of workers is detected automatically.
-- Every run, including the warm-up, becomes one row in `project/results/runtimes.csv`: task, impl, author, size, workers, run, seconds, exit code and YARN application id. The full job output goes to `project/results/logs/`.
+- `IMPL` is `mr`, `rdd`, `df` or `df_udf`; `AUTHOR` is `hand` or `llm`. The number of workers is detected automatically.
+- Every run, including the warm-up, becomes one row in `results/runtimes.csv`: task, impl, author, size, workers, run, seconds, exit code and YARN application id. The full job output goes to `results/logs/`.
 - The output of the last run stays in `HDFS_OUT` for the correctness check.
 - If a run fails, the script stops and prints the end of the log.
 - Spark uses dynamic allocation: like MapReduce, it asks YARN for as many 1-core executors as it has tasks, up to the size of the cluster. Without this, Spark uses only 2 executors and waits 30 s at startup (seen in testing: 35 s → 12.5 s for the same small job).
@@ -99,11 +100,11 @@ hdfs dfs -ls /data
 
 Folders shared with the client container:
 
-| On your computer | In `client` |
+| In the repo | In `client` |
 |---|---|
-| `project/jobs/` | `/jobs` (our code) |
-| `project/data/` | `/local-data` (input files) |
-| `project/results/` | `/results` (runtimes.csv, logs) |
+| `jobs/` | `/jobs` (our code) |
+| `data/` | `/local-data` (input files) |
+| `results/` | `/results` (runtimes.csv, logs) |
 
 ## 6. Stop / reset
 

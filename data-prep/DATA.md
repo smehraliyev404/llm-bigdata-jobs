@@ -71,8 +71,19 @@ The sets are nested and in time order (2022-01 onwards), so a bigger size only a
 ./scripts/load-data.sh zones      /data/lookup
 ```
 
-Job arguments are always `<trips input> <output> [<lookup file>]`, for example
-`spark-submit /jobs/df/task_c.py hdfs:///data/5gb /out/c_df_hand hdfs:///data/lookup/taxi_zones.csv`.
+Job arguments are `<trips input> <output>` for tasks a, b and d. Task c also needs the lookup file, and its position depends on the version:
+
+| Task c version | Arguments |
+|---|---|
+| MapReduce, RDD and all LLM versions | `<trips input> <output> <lookup file>` |
+| Our DataFrame jobs (`jobs/df/`, `jobs/df_udf/`) | `<trips input> <lookup file> <output>` |
+
+For example:
+
+```bash
+spark-submit /jobs/rdd/task_c.py /data/5gb /out/c_rdd_hand /data/lookup/taxi_zones.csv
+spark-submit /jobs/df/task_c.py /data/5gb /data/lookup/taxi_zones.csv /out/c_df_hand
+```
 
 ## Moving it to the workstation
 

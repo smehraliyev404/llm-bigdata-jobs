@@ -12,7 +12,7 @@ We compare **MapReduce**, **Spark RDD** and **Spark DataFrame** on 4 tasks (filt
 
 All numbers are medians of 3 timed runs on 3 workers (`results/runtimes.csv`).
 
-- **RQ1 Performance:** at 10 GB Spark DataFrame is the fastest on all 4 tasks. At 1 GB MapReduce wins tasks a–c, because Spark's start-up time dominates short jobs. Going from 1 to 3 workers gives a 1.3–2.4× speed-up, not 3×. Rewriting the DataFrame jobs without Python UDFs made them 1.5–3.2× faster.
+- **RQ1 Performance:** among our hand-written jobs, Spark DataFrame is the fastest on all 4 tasks at 10 GB. At 1 GB MapReduce wins tasks a–c, because Spark's start-up time dominates short jobs. Going from 1 to 3 workers gives a 1.3–2.4× speed-up, not 3×. Rewriting the DataFrame jobs without Python UDFs made them 1.5–3.2× faster.
 - **RQ2 Developer effort:** the LLM versions are longer than ours for MapReduce and RDD, shorter for DataFrame (`effort/rq2_table.csv`). Time spent on the hand-written jobs: MapReduce 315 min, RDD 295 min, DataFrame 265 min (`effort/time-log.csv`).
 - **RQ3 LLM code:** all 12 LLM-generated jobs ran and gave output identical to ours on the first try (`results/correctness.csv`). At 10 GB they were faster than ours for MapReduce and RDD on tasks b–d, and slower on every DataFrame task.
 
@@ -44,7 +44,7 @@ NYC TLC Yellow Taxi trip records, January 2022 onwards ([source](https://www.nyc
 2. Input and output paths come from command-line arguments, never hard-coded.
 3. No file or folder names starting with `_` or `.` (MapReduce skips them).
 4. Same output for every version of a task: same columns and sorting, averages rounded to 2 decimals, same rules for empty/bad rows.
-5. Code freeze: Tue 8 Dec evening, tagged `code-freeze` in git. After that only bug fixes for wrong output.
+5. Code freeze: Thu 10 Dec, tagged `code-freeze` in git. After that, only the DataFrame jobs were rewritten, to remove the Python UDFs. The first version is kept in `jobs/df_udf/`.
 
 ## Quick start
 
@@ -52,7 +52,8 @@ NYC TLC Yellow Taxi trip records, January 2022 onwards ([source](https://www.nyc
 cd cluster
 ./scripts/download.sh           # once: Hadoop + Spark (~900 MB)
 ./scripts/start.sh              # laptop (lab: ./scripts/start.sh workstation 3)
-./scripts/load-data.sh 1gb /data/1gb
+./scripts/load-data.sh trips_1gb /data/1gb
+./scripts/load-data.sh zones /data/lookup   # zone lookup, needed by task c
 ./scripts/build-mr.sh           # compile jobs/mr/src -> jobs/mr/tasks.jar
 ./scripts/bench.sh a df hand 1gb /out/a_df_hand spark-submit /jobs/df/task_a.py hdfs:///data/1gb /out/a_df_hand
 ```

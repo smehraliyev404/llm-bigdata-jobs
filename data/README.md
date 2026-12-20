@@ -17,6 +17,6 @@ The full dataset is not in git (about 10 GB). It is rebuilt from the public sour
 
 ## Local layout (when you rebuild it)
 
-- One folder per size: `1gb/`, `5gb/`, `10gb/` (several CSV part files per folder are fine)
+- One folder per size: `trips_1gb/`, `trips_5gb/`, `trips_10gb/` (several CSV part files per folder are fine)
 - No file or folder names starting with `_` or `.` (MapReduce skips them as hidden files)
-- Load into HDFS: `cd cluster && ./scripts/load-data.sh 5gb /data/5gb`
+- Load into HDFS: `cd cluster && ./scripts/load-data.sh trips_5gb /data/5gb`
